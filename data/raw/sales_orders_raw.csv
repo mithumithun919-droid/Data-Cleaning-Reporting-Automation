@@ -1,0 +1,1226 @@
+order_id,order_date,customer_id,region,sales_channel,product,quantity,unit_price,discount_pct,payment_method,customer_email,gross_sales,net_sales
+ORD00001,2025-01-01,CUST0036,South,Retail,Monitor,6.0,17707.53,0.205,Cash,customer37@example.com,106245.18,84464.92
+ORD00002,2025-01-02,CUST0310,West,Retail,Headphones,3.0,68597.5,0.06,Card,customer150@example.com,205792.5,193444.95
+ORD00003,2025-01-03,CUST0262,West,Online,Monitor,3.0,9307.2,0.115,Net Banking,customer140@example.com,27921.6,24710.62
+ORD00004,2025-01-04,CUST0176,East,Retail,Tablet,2.0,,0.044,Card,customer138@example.com,104722.58,100114.79
+ORD00005,2025-01-05,CUST0174,West,Retail,Tablet,1.0,63514.25,0.166,Net Banking,customer352@example.com,63514.25,52970.88
+ORD00006,2025-01-06,CUST0344, south ,Retail,Phone,5.0,63929.02,0.219,UPI,customer3@example.com,319645.1,249642.82
+ORD00007,2025-01-07,CUST0035,West,Online,Phone,8.0,16438.65,0.106,UPI,customer216@example.com,131509.2,117569.22
+ORD00008,2025-01-08,CUST0279,North,Online,Monitor,2.0,5566.47,0.049,Card,customer393@example.com,11132.94,10587.43
+ORD00009,2025-01-09,CUST0081,East,Online,Laptop,4.0,38341.46,0.068,Net Banking,customer351@example.com,153365.84,142936.96
+ORD00010,2025-01-10,CUST0038,South,Online,Laptop,8.0,17490.38,0.245,Cash,customer243@example.com,139923.04,105641.9
+ORD00011,2025-01-11,CUST0211,South,Online,Phone,7.0,59543.27,0.08,Card,customer400@example.com,416802.89,383458.66
+ORD00012,2025-01-12,CUST0391,East,Online,Monitor,1.0,30544.05,0.232,Card,customer161@example.com,30544.05,23457.83
+ORD00013,2025-01-13,CUST0295,West,Retail,Monitor,5.0,38387.81,0.099,Cash,customer245@example.com,191939.05,172937.08
+ORD00014,2025-01-14,CUST0305,West,Online,Tablet,2.0,9956.5,0.057,Net Banking,customer218@example.com,19913.0,18777.96
+ORD00015,2025-01-15,CUST0287,South,ONLINE ,Tablet,2.0,48393.13,0.218,Card,customer19@example.com,96786.26,75686.86
+ORD00016,2025-01-16,CUST0315,East,Online,Laptop,2.0,16054.62,0.141,Card,customer17@example.com,32109.24,27581.84
+ORD00017,2025-01-17,CUST0206,West,Retail,Phone,5.0,57826.14,0.009,Cash,customer359@example.com,289130.7,286528.52
+ORD00018,2025-01-18,CUST0052,South,Online,Laptop,2.0,6374.44,0.288,Card,customer70@example.com,12748.88,9077.2
+ORD00019,2025-01-19,CUST0336,North,Online,Monitor,3.0,82959.48,0.044,UPI,customer142@example.com,248878.44,237927.79
+ORD00020,2025-01-20,CUST0181,North,Retail,Monitor,2.0,58295.21,0.106,Card,customer250@example.com,116590.42,104231.84
+ORD00021,2025-01-21,CUST0201,West,Wholesale,Phone,3.0,15733.41,0.115,UPI,,47200.23,41772.2
+ORD00022,2025-01-22,CUST0149,South,Online,Phone,6.0,1543.11,0.147,Cash,customer206@example.com,9258.66,7897.64
+ORD00023,2025-01-23,CUST0074,West,Online,Phone,4.0,-500.0,0.236,UPI,customer392@example.com,114649.12,87591.93
+ORD00024,2025-01-24,CUST0371,South,Retail,Headphones,3.0,13285.64,0.002,UPI,customer315@example.com,39856.92,39777.21
+ORD00025,2025-01-25,CUST0313,West,Retail,Tablet,5.0,18838.52,0.28,UPI,customer377@example.com,94192.6,67818.67
+ORD00026,2025-01-26,CUST0258,South,Online,Monitor,5.0,74228.31,0.194,Cash,customer264@example.com,371141.55,299140.09
+ORD00027,2025-01-27,CUST0161,West,Online,Tablet,1.0,51411.27,0.285,Card,customer392@example.com,51411.27,36759.06
+ORD00028,2025-01-28,CUST0330,North,Online,Monitor,8.0,15287.14,0.245,Card,customer241@example.com,122297.12,92334.33
+ORD00029,2025-01-29,CUST0219,South,Wholesale,Tablet,8.0,47471.22,0.278,Card,customer217@example.com,379769.76,274193.77
+ORD00030,2025-01-30,CUST0178,West,Online,Phone,5.0,22001.83,0.18,Net Banking,customer327@example.com,110009.15,90207.5
+ORD00031,2025-01-31,CUST0181,West,Online,Headphones,5.0,82985.4,0.107,Cash,customer348@example.com,414927.0,370529.81
+ORD00032,2025-02-01,CUST0091,West,Wholesale,Monitor,6.0,3122.9,0.133,Card,customer28@example.com,18737.4,16245.33
+ORD00033,2025-02-02,CUST0037,North,Online,Monitor,4.0,62340.75,0.197,UPI,customer365@example.com,249363.0,200238.49
+ORD00034,2025-02-03,CUST0222,South,Online,Headphones,3.0,65784.2,0.128,UPI,customer277@example.com,197352.6,172091.47
+ORD00035,2025-02-04,CUST0356,North,Online,Phone,3.0,6035.33,0.22,Card,customer360@example.com,18105.99,14122.67
+ORD00036,2025-02-05,CUST0026,North,Online,Laptop,2.0,14898.74,0.028,Net Banking,customer287@example.com,29797.48,28963.15
+ORD00037,2025-02-06,CUST0344,,Online,Tablet,7.0,32881.56,0.249,Net Banking,customer371@example.com,230170.92,172858.36
+ORD00038,2025-02-07,CUST0332,East,Online,Phone,3.0,73839.31,0.061,Card,customer111@example.com,221517.93,208005.34
+ORD00039,2025-02-08,CUST0111,West,Retail,Tablet,3.0,45807.04,0.283,Card,customer76@example.com,137421.12,98530.94
+ORD00040,2025-02-09,CUST0253,West,Retail,Phone,8.0,55821.72,0.047,UPI,customer79@example.com,446573.76,425584.79
+ORD00041,2025-02-10,CUST0067,East,Online,Phone,5.0,66632.04,0.039,Cash,customer101@example.com,333160.2,320166.95
+ORD00042,2025-02-11,CUST0304,West,Retail,Phone,5.0,70450.59,0.244,Net Banking,customer86@example.com,352252.95,266303.23
+ORD00043,2025-02-12,CUST0281,North,Online,Phone,2.0,40667.49,0.246,UPI,customer177@example.com,81334.98,61326.57
+ORD00044,2025-02-13,CUST0142,South,Wholesale,Monitor,3.0,43419.34,0.222,UPI,customer80@example.com,130258.02,101340.74
+ORD00045,2025-02-14,CUST0028,East,Online,Tablet,6.0,61129.2,0.288,Card,customer64@example.com,366775.2,261143.94
+ORD00046,2025-02-15,CUST0389,West,Retail,Tablet,4.0,22641.93,0.081,Card,customer210@example.com,90567.72,83231.73
+ORD00047,2025-02-16,CUST0179,North,Online,Laptop,2.0,72682.56,0.248,Card,,145365.12,109314.57
+ORD00048,2025-02-17,CUST0358,South,Retail,Tablet,7.0,2109.6,0.106,UPI,,14767.2,13201.88
+ORD00049,2025-02-18,CUST0272,East,Online,Laptop,4.0,16922.07,0.161,Cash,customer205@example.com,67688.28,56790.47
+ORD00050,2025-02-19,CUST0312,North,Retail,Phone,6.0,68086.93,0.134,Card,customer264@example.com,408521.58,353779.69
+ORD00051,2025-02-20,CUST0304,South,Online,Tablet,3.0,29152.86,0.002,Card,customer283@example.com,87458.58,87283.66
+ORD00052,2025-02-21,CUST0078,West,Wholesale,Laptop,5.0,13033.35,0.172,Net Banking,customer43@example.com,65166.75,53958.07
+ORD00053,2025-02-22,CUST0146,East,Online,Phone,7.0,16158.79,0.224,Net Banking,customer294@example.com,113111.53,87774.55
+ORD00054,2025-02-23,CUST0187,South,Retail,Phone,8.0,45278.53,0.052,Cash,customer11@example.com,362228.24,343392.37
+ORD00055,2025-02-24,CUST0200,West,Retail,Headphones,2.0,71979.27,0.279,Cash,customer95@example.com,143958.54,103794.11
+ORD00056,2025-02-25,CUST0018,South,Wholesale,Headphones,6.0,6330.58,0.159,Cash,,37983.48,31944.11
+ORD00057,2025-02-26,CUST0219,West,Online,Laptop,8.0,2930.21,0.053,UPI,customer342@example.com,23441.68,22199.27
+ORD00058,2025-02-27,CUST0062,South,Online,Monitor,6.0,39726.48,0.194,Card,customer77@example.com,238358.88,192117.26
+ORD00059,2025-02-28,CUST0298,East,Online,Monitor,2.0,81291.26,0.058,UPI,customer313@example.com,162582.52,153152.73
+ORD00060,2025-03-01,CUST0274,South,Online,Phone,2.0,23968.18,0.019,Cash,customer396@example.com,47936.36,47025.57
+ORD00061,2025-03-02,CUST0370,South,Retail,Tablet,2.0,81543.79,1.5,Cash,customer384@example.com,163087.58,129491.54
+ORD00062,2025-03-03,CUST0298,West,Wholesale,Monitor,1.0,75492.21,0.033,Cash,customer122@example.com,75492.21,73000.97
+ORD00063,2025-03-04,CUST0147,North,Wholesale,Phone,7.0,24317.38,0.032,Cash,customer39@example.com,170221.66,164774.57
+ORD00064,2025-03-05,CUST0388,North,Online,Laptop,8.0,69504.65,0.222,Card,customer89@example.com,556037.2,432596.94
+ORD00065,2025-03-06,CUST0165,South,Retail,Phone,5.0,58408.67,0.017,Cash,customer308@example.com,292043.35,287078.61
+ORD00066,2025-03-07,CUST0131,East,Wholesale,Phone,5.0,43675.77,0.243,Net Banking,customer79@example.com,218378.85,165312.79
+ORD00067,2025-03-08,CUST0363,West,Wholesale,Phone,7.0,36149.85,0.239,Cash,customer259@example.com,253048.95,192570.25
+ORD00068,2025-03-09,CUST0149,West,Online,Phone,4.0,69382.31,0.042,Cash,customer150@example.com,277529.24,265873.01
+ORD00069,2025-03-10,CUST0031,South,Online,Laptop,4.0,67484.17,0.156,Card,customer307@example.com,269936.68,227826.56
+ORD00070,2025-03-11,CUST0188,South,Retail,Headphones,5.0,64424.66,0.029,Net Banking,customer243@example.com,322123.3,312781.72
+ORD00071,2025-03-12,CUST0319,North,Online,Laptop,3.0,84852.37,0.19,UPI,customer235@example.com,254557.11,206191.26
+ORD00072,,CUST0076,East,Online,Monitor,1.0,40856.08,0.019,UPI,customer313@example.com,40856.08,40079.81
+ORD00073,2025-03-14,CUST0186,West,Wholesale,Monitor,5.0,68656.03,0.283,UPI,customer382@example.com,343280.15,246131.87
+ORD00074,2025-03-15,CUST0052,East,Wholesale,Monitor,7.0,73358.79,0.062,Card,customer146@example.com,513511.53,481673.82
+ORD00075,2025-03-16,CUST0275,East,Wholesale,Headphones,1.0,18262.16,0.205,Net Banking,customer212@example.com,18262.16,14518.42
+ORD00076,2025-03-17,CUST0191,South,Retail,Laptop,2.0,3910.92,0.038,Cash,customer251@example.com,7821.84,7524.61
+ORD00077,2025-03-18,CUST0133,West,Online,Phone,3.0,34611.95,0.063,UPI,customer330@example.com,103835.85,97294.19
+ORD00078,2025-03-19,CUST0091,South,Online,Laptop,7.0,72872.76,0.135,Net Banking,customer193@example.com,510109.32,441244.56
+ORD00079,2025-03-20,CUST0226,North,Online,Tablet,5.0,24822.59,0.172,Card,customer150@example.com,124112.95,102765.52
+ORD00080,2025-03-21,CUST0268,South,Retail,Monitor,5.0,59605.86,0.3,UPI,customer339@example.com,298029.3,208620.51
+ORD00081,2025-03-22,CUST0377,North,Online,Headphones,6.0,972.02,0.008,Cash,customer382@example.com,5832.12,5785.46
+ORD00082,2025-03-23,CUST0175,North,Retail,Phone,3.0,30431.6,0.0,Card,customer228@example.com,91294.8,91294.8
+ORD00083,2025-03-24,CUST0065,North,Online,Phone,6.0,52453.49,0.105,Cash,customer42@example.com,314720.94,281675.24
+ORD00084,2025-03-25,CUST0334, south ,Retail,Headphones,1.0,,0.11,Net Banking,customer116@example.com,11333.95,10087.22
+ORD00085,2025-03-26,CUST0252,East,Online,Monitor,1.0,76247.78,0.265,Cash,customer186@example.com,76247.78,56042.12
+ORD00086,2025-03-27,CUST0281,South,Online,Monitor,7.0,13578.59,0.274,Card,customer282@example.com,95050.13,69006.39
+ORD00087,2025-03-28,CUST0039,South,Online,Tablet,6.0,77364.02,0.264,Cash,customer268@example.com,464184.12,341639.51
+ORD00088,2025-03-29,CUST0125, south ,Online,Tablet,2.0,18667.35,0.043,UPI,customer329@example.com,37334.7,35729.31
+ORD00089,2025-03-30,CUST0308,West,Wholesale,Phone,-2.0,84515.69,0.124,Cash,customer12@example.com,338062.76,296142.98
+ORD00090,2025-03-31,CUST0333,South,Online,Monitor,1.0,51541.98,0.224,Cash,customer187@example.com,51541.98,39996.58
+ORD00091,2025-04-01,CUST0175,South,Online,Phone,6.0,7489.8,0.094,Card,customer281@example.com,44938.8,40714.55
+ORD00092,2025-04-02,CUST0322,West,Retail,Headphones,7.0,5875.72,0.199,Card,customer395@example.com,41130.04,32945.16
+ORD00093,2025-04-03,CUST0337,South,Retail,Laptop,3.0,6692.12,0.071,Card,customer57@example.com,20076.36,18650.94
+ORD00094,2025-04-04,CUST0155,South,Online,Tablet,3.0,50284.42,0.097,Card,customer352@example.com,150853.26,136220.49
+ORD00095,2025-04-05,CUST0360,West,Online,Phone,2.0,68880.88,0.258,UPI,customer4@example.com,137761.76,102219.23
+ORD00096,2025-04-06,CUST0116,South,Online,Monitor,4.0,34460.8,0.075,Card,customer79@example.com,137843.2,127504.96
+ORD00097,2025-04-07,CUST0096,West,Retail,Monitor,3.0,38005.35,0.289,Net Banking,customer339@example.com,114016.05,81065.41
+ORD00098,2025-04-08,CUST0273,East,Online,Headphones,2.0,50233.2,0.092,Net Banking,customer315@example.com,100466.4,91223.49
+ORD00099,2025-04-09,CUST0255,East,Online,Monitor,4.0,45471.89,0.007,Card,customer390@example.com,181887.56,180614.35
+ORD00100,2025-04-10,CUST0056,South,Online,Phone,7.0,58594.43,0.076,UPI,customer241@example.com,410161.01,378988.77
+ORD00101,2025-04-11,CUST0334,South,Retail,Phone,7.0,40286.66,0.051,Cash,customer247@example.com,282006.62,267624.28
+ORD00102,2025-04-12,CUST0080,South,Online,Headphones,3.0,60778.31,0.152,Cash,customer214@example.com,182334.93,154620.02
+ORD00103,2025-04-13,CUST0322,North,Retail,Tablet,8.0,84772.35,0.034,Cash,customer205@example.com,678178.8,655120.72
+ORD00104,,CUST0003,West,Online,Laptop,2.0,30002.71,0.188,Net Banking,customer206@example.com,60005.42,48724.4
+ORD00105,2025-04-15,CUST0319,South,Retail,Headphones,8.0,1384.04,0.262,Cash,customer118@example.com,11072.32,8171.37
+ORD00106,2025-04-16,CUST0315,East,Online,Monitor,3.0,10984.16,0.109,Cash,customer342@example.com,32952.48,29360.66
+ORD00107,2025-04-17,CUST0313,West,Online,Laptop,5.0,47204.98,0.051,Cash,customer143@example.com,236024.9,223987.63
+ORD00108,2025-04-18,CUST0266,West,Online,Monitor,2.0,29491.42,0.12,Cash,customer245@example.com,58982.84,51904.9
+ORD00109,2025-04-19,CUST0189,South,Retail,Monitor,7.0,79919.53,0.236,UPI,,559436.71,427409.65
+ORD00110,2025-04-20,CUST0283,South,Wholesale,Monitor,3.0,53463.31,0.177,Cash,customer216@example.com,160389.93,132000.91
+ORD00111,2025-04-21,CUST0111,West,Online,Headphones,7.0,44398.07,0.03,Net Banking,customer245@example.com,310786.49,301462.9
+ORD00112,2025-04-22,CUST0313,East,Online,Tablet,1.0,67904.04,0.161,UPI,customer20@example.com,67904.04,56971.49
+ORD00113,2025-04-23,CUST0223,West,Wholesale,Tablet,5.0,22239.63,0.14,Card,customer127@example.com,111198.15,95630.41
+ORD00114,2025-04-24,CUST0184,West,Online,Monitor,2.0,69740.87,0.098,Cash,customer180@example.com,139481.74,125812.53
+ORD00115,2025-04-25,CUST0203,West,Online,Laptop,8.0,609.12,0.033,Net Banking,customer158@example.com,4872.96,4712.15
+ORD00116,2025-04-26,CUST0228,North,Online,Laptop,4.0,52805.69,0.294,Net Banking,customer364@example.com,211222.76,149123.27
+ORD00117,2025-04-27,CUST0015,East,Retail,Headphones,6.0,79477.19,0.053,Cash,customer359@example.com,476863.14,451589.39
+ORD00118,2025-04-28,CUST0056,North,Retail,Phone,8.0,67042.34,0.058,Net Banking,customer285@example.com,536338.72,505231.07
+ORD00119,2025-04-29,CUST0099,East,Retail,Tablet,5.0,72610.13,0.044,UPI,customer141@example.com,363050.65,347076.42
+ORD00120,2025-04-30,CUST0046,West,Wholesale,Phone,1.0,33952.21,0.171,UPI,customer21@example.com,33952.21,28146.38
+ORD00121,2025-05-01,CUST0176,South,Online,Phone,2.0,70121.83,0.133,UPI,customer303@example.com,140243.66,121591.25
+ORD00122,2025-05-02,CUST0268,South,Online,Tablet,2.0,46977.9,0.075,UPI,customer354@example.com,93955.8,86909.12
+ORD00123,2025-05-03,CUST0262,North,Online,Headphones,-2.0,52709.43,0.129,Cash,customer196@example.com,421675.44,367279.31
+ORD00124,2025-05-04,CUST0189,West,Online,Tablet,8.0,5337.18,0.202,Net Banking,customer331@example.com,42697.44,34072.56
+ORD00125,2025-05-05,CUST0343,North,Online,Laptop,4.0,17411.35,0.085,UPI,customer373@example.com,69645.4,63725.54
+ORD00126,2025-05-06,CUST0227,North,Online,Phone,8.0,46989.14,0.275,Card,customer219@example.com,375913.12,272537.01
+ORD00127,2025-05-07,CUST0032,South,Online,Laptop,2.0,5327.51,0.092,Net Banking,customer84@example.com,10655.02,9674.76
+ORD00128,2025-05-08,CUST0306,,Retail,Headphones,6.0,63113.47,0.059,Net Banking,customer9@example.com,378680.82,356338.65
+ORD00129,2025-05-09,CUST0230,South,Online,Phone,4.0,,0.286,Net Banking,customer303@example.com,285843.32,204092.13
+ORD00130,2025-05-10,CUST0254,South,Online,Phone,2.0,78258.67,0.243,UPI,customer225@example.com,156517.34,118483.63
+ORD00131,2025-05-11,CUST0227,South,Retail,Laptop,3.0,8964.7,0.103,Cash,customer62@example.com,26894.1,24124.01
+ORD00132,2025-05-12,CUST0222,North,Retail,Tablet,4.0,79897.32,0.252,Cash,customer22@example.com,319589.28,239052.78
+ORD00133,2025-05-13,CUST0037,North,Retail,Headphones,3.0,6074.03,0.156,Net Banking,customer388@example.com,18222.09,15379.44
+ORD00134,2025-05-14,CUST0224,South,Retail,Tablet,2.0,40478.86,0.104,Net Banking,customer129@example.com,80957.72,72538.12
+ORD00135,2025-05-15,CUST0318,North,Retail,Monitor,3.0,71477.25,0.252,Net Banking,customer131@example.com,214431.75,160394.95
+ORD00136,2025-05-16,CUST0122,East,Online,Laptop,2.0,6301.84,0.226,UPI,customer252@example.com,12603.68,9755.25
+ORD00137,2025-05-17,CUST0242,North,Online,Laptop,8.0,1893.26,0.089,Card,customer146@example.com,15146.08,13798.08
+ORD00138,2025-05-18,CUST0013,South,Retail,Monitor,4.0,2461.82,0.182,Card,customer366@example.com,9847.28,8055.08
+ORD00139,2025-05-19,CUST0139,South,Online,Laptop,1.0,43629.03,0.111,Net Banking,customer273@example.com,43629.03,38786.21
+ORD00140,2025-05-20,CUST0175,South,Online,Tablet,5.0,69051.66,0.0,Net Banking,customer144@example.com,345258.3,345258.3
+ORD00141,2025-05-21,CUST0394,North,Online,Phone,8.0,11136.67,0.289,Card,customer107@example.com,89093.36,63345.38
+ORD00142,2025-05-22,CUST0086,North,Online,Laptop,3.0,10898.26,0.165,UPI,customer345@example.com,32694.78,27300.14
+ORD00143,2025-05-23,CUST0111,West,Online,Tablet,7.0,48477.49,0.18,Card,customer237@example.com,339342.43,278260.79
+ORD00144,2025-05-24,CUST0164,North,Online,Headphones,5.0,,0.18,UPI,customer368@example.com,100915.6,82750.79
+ORD00145,2025-05-25,CUST0398,South,Retail,Laptop,6.0,62162.59,0.165,Cash,customer139@example.com,372975.54,311434.58
+ORD00146,2025-05-26,CUST0342,South,Wholesale,Headphones,3.0,80736.64,0.087,Cash,customer9@example.com,242209.92,221137.66
+ORD00147,2025-05-27,CUST0014,South,Online,Tablet,1.0,65194.73,0.291,UPI,customer360@example.com,65194.73,46223.06
+ORD00148,2025-05-28,CUST0094,South,Wholesale,Monitor,3.0,74602.89,0.187,UPI,customer96@example.com,223808.67,181956.45
+ORD00149,2025-05-29,CUST0329,West,Online,Laptop,8.0,44332.96,0.201,Cash,customer339@example.com,354663.68,283376.28
+ORD00150,2025-05-30,CUST0024,West,Wholesale,Headphones,7.0,70805.83,0.136,Cash,customer284@example.com,495640.81,428233.66
+ORD00151,2025-05-31,CUST0343,South,Wholesale,Laptop,7.0,15832.75,0.086,Card,customer93@example.com,110829.25,101297.93
+ORD00152,2025-06-01,CUST0113,South,Online,Headphones,8.0,6135.65,0.019,Card,,49085.2,48152.58
+ORD00153,2025-06-02,CUST0368,South,Retail,Monitor,3.0,55876.43,0.105,UPI,customer33@example.com,167629.29,150028.21
+ORD00154,2025-06-03,CUST0118,South,Wholesale,Phone,3.0,4747.78,0.053,UPI,customer157@example.com,14243.34,13488.44
+ORD00155,2025-06-04,CUST0174,East,Wholesale,Laptop,8.0,75898.55,0.199,Net Banking,customer143@example.com,607188.4,486357.91
+ORD00156,2025-06-05,CUST0265,South,Wholesale,Monitor,5.0,58890.06,0.264,Net Banking,customer263@example.com,294450.3,216715.42
+ORD00157,2025-06-06,CUST0051,South,Retail,Laptop,3.0,80953.79,0.091,Cash,customer214@example.com,242861.37,220760.99
+ORD00158,2025-06-07,CUST0223,West,Online,Monitor,3.0,26920.51,0.1,Card,customer245@example.com,80761.53,72685.38
+ORD00159,2025-06-08,CUST0203,North,Retail,Monitor,8.0,41503.3,0.201,Card,customer191@example.com,332026.4,265289.09
+ORD00160,2025-06-09,CUST0314,,Retail,Phone,1.0,63134.09,0.045,UPI,customer296@example.com,63134.09,60293.06
+ORD00161,2025-06-10,CUST0399,East,ONLINE ,Phone,1.0,20901.24,0.279,Cash,customer65@example.com,20901.24,15069.79
+ORD00162,2025-06-11,CUST0266,North,Online,Phone,6.0,46217.5,0.109,Cash,customer288@example.com,277305.0,247078.76
+ORD00163,2025-06-12,CUST0164,North,Retail,Phone,1.0,56173.9,0.03,Card,customer21@example.com,56173.9,54488.68
+ORD00164,2025-06-13,CUST0163,North,Online,Laptop,2.0,83206.15,0.052,Net Banking,customer35@example.com,166412.3,157758.86
+ORD00165,2025-06-14,CUST0168,West,Retail,Phone,8.0,63389.13,0.28,UPI,customer290@example.com,507113.04,365121.39
+ORD00166,2025-06-15,CUST0326,North,Online,Monitor,4.0,10349.78,0.074,Cash,customer64@example.com,41399.12,38335.59
+ORD00167,2025-06-16,CUST0129,North,Retail,Phone,6.0,40586.98,0.199,Card,customer309@example.com,243521.88,195061.03
+ORD00168,2025-06-17,CUST0067,North,Retail,Monitor,4.0,50189.45,0.047,Net Banking,customer54@example.com,200757.8,191322.18
+ORD00169,2025-06-18,CUST0134,North,Online,Headphones,1.0,12761.65,0.058,Cash,customer59@example.com,12761.65,12021.47
+ORD00170,2025-06-19,CUST0010,East,Online,Monitor,2.0,36915.93,0.264,Card,customer373@example.com,73831.86,54340.25
+ORD00171,2025-06-20,CUST0043,South,Online,Tablet,7.0,24391.09,0.044,UPI,customer71@example.com,170737.63,163225.17
+ORD00172,2025-06-21,CUST0037,East,Wholesale,Phone,1.0,10408.75,0.006,UPI,customer366@example.com,10408.75,10346.3
+ORD00173,2025-06-22,CUST0309,East,Retail,Headphones,5.0,43694.35,0.15,Card,customer140@example.com,218471.75,185700.99
+ORD00174,2025-06-23,CUST0289,West,Online,Phone,3.0,14370.84,0.259,Net Banking,customer319@example.com,43112.52,31946.38
+ORD00175,2025-06-24,CUST0279,North,Online,Tablet,3.0,50338.99,0.098,Net Banking,customer376@example.com,151016.97,136217.31
+ORD00176,2025-06-25,CUST0185,West,Online,Tablet,,14714.85,0.038,Net Banking,customer47@example.com,117718.8,113245.49
+ORD00177,2025-06-26,CUST0287,East,Online,Monitor,5.0,61602.31,0.295,UPI,customer133@example.com,308011.55,217148.14
+ORD00178,2025-06-27,CUST0065,North,Wholesale,Tablet,5.0,16877.2,0.203,Cash,customer230@example.com,84386.0,67255.64
+ORD00179,2025-06-28,CUST0361,West,Retail,Monitor,-2.0,76220.53,0.255,UPI,customer347@example.com,228661.59,170352.88
+ORD00180,2025-06-29,CUST0201,West,Online,Headphones,4.0,2568.62,0.226,UPI,customer75@example.com,10274.48,7952.45
+ORD00181,2025-06-30,CUST0376,South,Wholesale,Phone,6.0,44537.08,0.209,Cash,customer75@example.com,267222.48,211372.98
+ORD00182,2025-07-01,CUST0061,West,Online,Headphones,1.0,27446.87,0.115,UPI,customer148@example.com,27446.87,24290.48
+ORD00183,2025-07-02,CUST0199,South,Wholesale,Laptop,2.0,19402.73,0.097,Net Banking,customer82@example.com,38805.46,35041.33
+ORD00184,2025-07-03,CUST0279,East,Online,Headphones,5.0,40271.18,0.215,Card,customer107@example.com,201355.9,158064.38
+ORD00185,2025-07-04,CUST0199,West,Retail,Laptop,5.0,71626.95,0.215,Card,customer52@example.com,358134.75,281135.78
+ORD00186,2025-07-05,CUST0179,South,Wholesale,Headphones,1.0,77828.22,0.285,Net Banking,customer332@example.com,77828.22,55647.18
+ORD00187,2025-07-06,CUST0067,West,Online,Phone,7.0,26020.0,0.171,Net Banking,customer319@example.com,182140.0,150994.06
+ORD00188,2025-07-07,CUST0153,South,Retail,Headphones,5.0,13406.72,0.088,Net Banking,customer58@example.com,67033.6,61134.64
+ORD00189,2025-07-08,CUST0096,West,Wholesale,Laptop,2.0,61309.89,0.147,UPI,customer215@example.com,122619.78,104594.67
+ORD00190,2025-07-09,CUST0121,East,Online,Tablet,7.0,49616.19,0.184,UPI,customer259@example.com,347313.33,283407.68
+ORD00191,2025-07-10,CUST0274,North,Online,Headphones,,17366.02,0.128,Card,customer252@example.com,138928.16,121145.36
+ORD00192,2025-07-11,CUST0253,South,Retail,Laptop,4.0,64709.04,0.237,UPI,customer394@example.com,258836.16,197491.99
+ORD00193,2025-07-12,CUST0243,South,Online,Phone,3.0,44277.46,0.175,Cash,customer257@example.com,132832.38,109586.71
+ORD00194,2025-07-13,CUST0145,North,Online,Laptop,3.0,55659.9,0.003,UPI,customer275@example.com,166979.7,166478.76
+ORD00195,2025-07-14,CUST0384,North,Online,Phone,5.0,30768.05,0.171,UPI,customer14@example.com,153840.25,127533.57
+ORD00196,2025-07-15,CUST0036,South,Retail,Phone,1.0,37519.61,0.19,Card,customer32@example.com,37519.61,30390.88
+ORD00197,2025-07-16,CUST0138,North,Online,Monitor,4.0,15615.96,0.275,UPI,customer248@example.com,62463.84,45286.28
+ORD00198,2025-07-17,CUST0048,North,Online,Phone,1.0,64389.07,0.124,Cash,customer364@example.com,64389.07,56404.83
+ORD00199,2025-07-18,CUST0136,East,Retail,Laptop,1.0,13641.01,0.172,Cash,customer160@example.com,13641.01,11294.76
+ORD00200,2025-07-19,CUST0385,East,Online,Laptop,4.0,66233.31,0.142,Cash,customer258@example.com,264933.24,227312.72
+ORD00201,2025-07-20,CUST0147,East,Retail,Headphones,6.0,67901.36,0.159,Net Banking,customer85@example.com,407408.16,342630.26
+ORD00202,2025-07-21,CUST0364,South,Online,Headphones,8.0,63549.77,0.02,Card,customer183@example.com,508398.16,498230.2
+ORD00203,2025-07-22,CUST0199,West,Wholesale,Phone,1.0,1994.14,0.269,UPI,customer301@example.com,1994.14,1457.72
+ORD00204,2025-07-23,CUST0280,East,Retail,Laptop,2.0,23470.73,0.273,Cash,customer264@example.com,46941.46,34126.44
+ORD00205,2025-07-24,CUST0183, south ,Online,Laptop,4.0,39994.79,0.164,UPI,customer46@example.com,159979.16,133742.58
+ORD00206,2025-07-25,CUST0107,North,Wholesale,Headphones,5.0,50762.83,0.167,Net Banking,customer352@example.com,253814.15,211427.19
+ORD00207,2025-07-26,CUST0306,East,Online,Monitor,8.0,78162.15,0.017,Card,customer371@example.com,625297.2,614667.15
+ORD00208,2025-07-27,CUST0388,North,Online,Monitor,6.0,32145.05,0.179,Card,customer191@example.com,192870.3,158346.52
+ORD00209,2025-07-28,CUST0106,South,Online,Phone,5.0,74420.72,0.129,UPI,customer137@example.com,372103.6,324102.24
+ORD00210,2025-07-29,CUST0312,West,Retail,Monitor,1.0,14184.29,0.213,UPI,customer213@example.com,14184.29,11163.04
+ORD00211,2025-07-30,CUST0105,North,Online,Laptop,1.0,31778.89,0.014,Net Banking,customer321@example.com,31778.89,31333.99
+ORD00212,2025-07-31,CUST0287,North,Online,Monitor,2.0,4775.67,0.213,UPI,customer181@example.com,9551.34,7516.9
+ORD00213,2025-08-01,CUST0316,West,Online,Tablet,6.0,63201.72,0.086,UPI,customer13@example.com,379210.32,346598.23
+ORD00214,2025-08-02,CUST0180,East,Online,Phone,3.0,13102.76,0.196,Card,customer30@example.com,39308.28,31603.86
+ORD00215,2025-08-03,CUST0295,North,Online,Monitor,2.0,22106.74,0.188,UPI,customer325@example.com,44213.48,35901.35
+ORD00216,2025-08-04,CUST0109,West,Online,Monitor,6.0,65973.49,0.068,Cash,customer315@example.com,395840.94,368923.76
+ORD00217,2025-08-05,CUST0032,West,Online,Tablet,7.0,45613.77,0.132,Cash,customer309@example.com,319296.39,277149.27
+ORD00218,2025-08-06,CUST0039,South,Online,Laptop,4.0,1532.79,0.251,Cash,customer51@example.com,6131.16,4592.24
+ORD00219,2025-08-07,CUST0179,East,Retail,Laptop,-2.0,539.21,0.182,UPI,customer69@example.com,4313.68,3528.59
+ORD00220,2025-08-08,CUST0362,South,Online,Headphones,6.0,43577.42,0.021,Card,customer158@example.com,261464.52,255973.77
+ORD00221,2025-08-09,CUST0052,North,Retail,Phone,6.0,26164.48,0.133,Card,,156986.88,136107.62
+ORD00222,2025-08-10,CUST0183,East,Online,Phone,7.0,15613.36,0.094,Card,customer155@example.com,109293.52,99019.93
+ORD00223,2025-08-11,CUST0282,South,Online,Monitor,,52290.73,0.192,Cash,customer224@example.com,104581.46,84501.82
+ORD00224,2025-08-12,CUST0081,East,Online,Phone,7.0,-500.0,0.184,Net Banking,customer113@example.com,137810.05,112453.0
+ORD00225,2025-08-13,CUST0289,West,Online,Phone,8.0,50480.34,0.003,Net Banking,customer50@example.com,403842.72,402631.19
+ORD00226,2025-08-14,CUST0123,North,Online,Monitor,8.0,32454.86,0.182,UPI,customer162@example.com,259638.88,212384.6
+ORD00227,2025-08-15,CUST0324,East,Retail,Tablet,5.0,16158.07,0.22,Card,customer290@example.com,80790.35,63016.47
+ORD00228,2025-08-16,CUST0232,South,Online,Monitor,7.0,12040.57,0.231,Cash,customer248@example.com,84283.99,64814.39
+ORD00229,2025-08-17,CUST0219,West,Online,Laptop,8.0,20400.25,0.018,Card,customer129@example.com,163202.0,160264.36
+ORD00230,2025-08-18,CUST0071,South,Retail,Tablet,7.0,2875.29,0.091,Cash,customer125@example.com,20127.03,18295.47
+ORD00231,2025-08-19,CUST0186,,Online,Tablet,8.0,26432.95,0.126,UPI,customer234@example.com,211463.6,184819.19
+ORD00232,2025-08-20,CUST0343,South,Online,Monitor,7.0,76700.46,0.054,Net Banking,,536903.22,507910.45
+ORD00233,2025-08-21,CUST0008,South,Online,Laptop,4.0,70724.8,0.126,Cash,customer334@example.com,282899.2,247253.9
+ORD00234,2025-08-22,CUST0304,East,Online,Laptop,6.0,31840.12,0.021,Cash,customer348@example.com,191040.72,187028.86
+ORD00235,2025-08-23,CUST0198,East,Online,Monitor,4.0,49094.32,0.034,UPI,customer11@example.com,196377.28,189700.45
+ORD00236,2025-08-24,CUST0288,East,Retail,Monitor,7.0,48377.07,0.201,Net Banking,customer389@example.com,338639.49,270572.95
+ORD00237,2025-08-25,CUST0266,West,Wholesale,Headphones,7.0,70502.63,0.079,Cash,customer10@example.com,493518.41,454530.46
+ORD00238,2025-08-26,CUST0173,West,Online,Phone,8.0,20351.96,0.213,Cash,customer184@example.com,162815.68,128135.94
+ORD00239,2025-08-27,CUST0124,South,Retail,Headphones,5.0,25439.2,0.014,UPI,customer267@example.com,127196.0,125415.26
+ORD00240,2025-08-28,CUST0251,South,Retail,Phone,4.0,25896.14,0.169,UPI,customer131@example.com,103584.56,86078.77
+ORD00241,2025-08-29,CUST0057,North,Online,Monitor,2.0,3809.64,0.117,Net Banking,customer82@example.com,7619.28,6727.82
+ORD00242,2025-08-30,CUST0234,West,Retail,Laptop,6.0,26988.33,0.239,UPI,customer19@example.com,161929.98,123228.71
+ORD00243,2025-08-31,CUST0038,South,Retail,Headphones,5.0,74665.4,0.235,Card,customer291@example.com,373327.0,285595.16
+ORD00244,2025-09-01,CUST0260,South,Wholesale,Phone,5.0,77549.75,0.113,UPI,customer15@example.com,387748.75,343933.14
+ORD00245,2025-09-02,CUST0252,North,Wholesale,Headphones,6.0,9630.63,0.187,UPI,customer194@example.com,57783.78,46978.21
+ORD00246,2025-09-03,CUST0034,West,Online,Phone,7.0,39124.66,0.068,UPI,customer158@example.com,273872.62,255249.28
+ORD00247,2025-09-04,CUST0303,South,Online,Monitor,,32631.18,0.174,Card,customer388@example.com,65262.36,53906.71
+ORD00248,2025-09-05,CUST0167,East,Online,Tablet,4.0,41774.26,0.024,Card,customer373@example.com,167097.04,163086.71
+ORD00249,2025-09-06,CUST0315,North,Online,Laptop,6.0,47307.01,0.13,UPI,customer328@example.com,283842.06,246942.59
+ORD00250,2025-09-07,CUST0017,West,ONLINE ,Laptop,7.0,2064.9,0.055,UPI,customer293@example.com,14454.3,13659.31
+ORD00251,2025-09-08,CUST0072,North,Wholesale,Monitor,7.0,71645.81,0.265,Card,customer218@example.com,501520.67,368617.69
+ORD00252,2025-09-09,CUST0198,North,Online,Laptop,7.0,82770.66,0.133,UPI,customer140@example.com,579394.62,502335.14
+ORD00253,2025-09-10,CUST0076,West,Online,Phone,7.0,55660.72,0.177,UPI,customer67@example.com,389625.04,320661.41
+ORD00254,2025-09-11,CUST0132,West,Retail,Tablet,8.0,56257.28,0.108,Card,customer388@example.com,450058.24,401451.95
+ORD00255,2025-09-12,CUST0265,North,Online,Phone,5.0,45043.49,0.087,UPI,customer154@example.com,225217.45,205623.53
+ORD00256,2025-09-13,CUST0058,South,Online,Laptop,2.0,28646.24,0.061,UPI,customer172@example.com,57292.48,53797.64
+ORD00257,2025-09-14,CUST0272,East,Wholesale,Monitor,5.0,12960.97,0.274,Card,customer57@example.com,64804.85,47048.32
+ORD00258,2025-09-15,CUST0042, south ,Online,Monitor,6.0,49790.96,0.24,Net Banking,customer111@example.com,298745.76,227046.78
+ORD00259,2025-09-16,CUST0071,South,Online,Monitor,1.0,4154.29,0.04,Card,customer254@example.com,4154.29,3988.12
+ORD00260,2025-09-17,CUST0236,South,Online,Headphones,7.0,70144.14,0.224,Cash,customer171@example.com,491008.98,381022.97
+ORD00261,2025-09-18,CUST0318, south ,Wholesale,Laptop,5.0,35980.18,0.126,Cash,customer235@example.com,179900.9,157233.39
+ORD00262,2025-09-19,CUST0069,East,Online,Tablet,8.0,35458.95,0.005,Net Banking,customer85@example.com,283671.6,282253.24
+ORD00263,2025-09-20,CUST0120,West,Online,Phone,2.0,28045.01,0.159,Cash,customer33@example.com,56090.02,47171.71
+ORD00264,,CUST0371,East,Online,Headphones,8.0,82405.81,0.039,Cash,customer355@example.com,659246.48,633535.87
+ORD00265,2025-09-22,CUST0396,,Online,Tablet,4.0,15156.72,0.063,Net Banking,customer173@example.com,60626.88,56807.39
+ORD00266,2025-09-23,CUST0233,West,Wholesale,Laptop,5.0,13158.21,0.209,Net Banking,customer145@example.com,65791.05,52040.72
+ORD00267,2025-09-24,CUST0179,West,Online,Monitor,6.0,14362.24,0.077,Card,customer115@example.com,86173.44,79538.09
+ORD00268,2025-09-25,CUST0139,West,Wholesale,Laptop,5.0,56094.35,0.268,Net Banking,customer264@example.com,280471.75,205305.32
+ORD00269,2025-09-26,CUST0245,North,Online,Phone,8.0,84313.94,0.197,UPI,customer226@example.com,674511.52,541632.75
+ORD00270,2025-09-27,CUST0237,North,Online,Monitor,2.0,20282.97,0.25,Card,customer156@example.com,40565.94,30424.46
+ORD00271,2025-09-28,CUST0118,West,Wholesale,Tablet,6.0,77010.51,0.185,Cash,customer373@example.com,462063.06,376581.39
+ORD00272,2025-09-29,CUST0010,North,Online,Monitor,8.0,23934.89,0.261,Net Banking,customer361@example.com,191479.12,141503.07
+ORD00273,2025-09-30,CUST0061,West,Online,Tablet,2.0,55194.73,0.109,Card,customer80@example.com,110389.46,98357.01
+ORD00274,2025-10-01,CUST0384,South,Wholesale,Headphones,3.0,3778.24,0.165,Card,customer257@example.com,11334.72,9464.49
+ORD00275,2025-10-02,CUST0168,East,Online,Tablet,4.0,42307.11,0.155,Net Banking,customer388@example.com,169228.44,142998.03
+ORD00276,2025-10-03,CUST0193,West,Online,Laptop,6.0,55759.35,0.271,Cash,customer196@example.com,334556.1,243891.4
+ORD00277,2025-10-04,CUST0187,South,Wholesale,Laptop,8.0,45749.47,0.049,Card,customer13@example.com,365995.76,348061.97
+ORD00278,2025-10-05,CUST0314,South,Online,Monitor,7.0,20482.77,0.173,Net Banking,customer53@example.com,143379.39,118574.76
+ORD00279,2025-10-06,CUST0026,East,Online,Laptop,7.0,70482.27,0.226,UPI,customer268@example.com,493375.89,381872.94
+ORD00280,2025-10-07,CUST0034,East,Online,Phone,4.0,82472.06,0.111,UPI,customer361@example.com,329888.24,293270.65
+ORD00281,2025-10-08,CUST0111,South,Online,Laptop,6.0,39220.95,0.26,UPI,customer52@example.com,235325.7,174141.02
+ORD00282,2025-10-09,CUST0195,East,Online,Phone,2.0,54180.57,0.112,Cash,customer219@example.com,108361.14,96224.69
+ORD00283,2025-10-10,CUST0269,West,Retail,Tablet,4.0,67258.48,0.052,Card,customer199@example.com,269033.92,255044.16
+ORD00284,2025-10-11,CUST0197,South,Online,Laptop,2.0,20792.05,0.175,UPI,customer115@example.com,41584.1,34306.88
+ORD00285,2025-10-12,CUST0177,North,Retail,Tablet,1.0,73525.72,0.126,UPI,customer253@example.com,73525.72,64261.48
+ORD00286,2025-10-13,CUST0376,South,Online,Headphones,7.0,24069.01,0.005,Card,,168483.07,167640.65
+ORD00287,2025-10-14,CUST0065,South,Online,Laptop,7.0,66024.08,0.021,Net Banking,customer96@example.com,462168.56,452463.02
+ORD00288,2025-10-15,CUST0229,North,Online,Laptop,5.0,9839.2,0.059,Card,customer22@example.com,49196.0,46293.44
+ORD00289,2025-10-16,CUST0217,North,Retail,Phone,1.0,24761.93,0.231,Net Banking,customer144@example.com,24761.93,19041.92
+ORD00290,2025-10-17,CUST0190,East,Online,Headphones,1.0,45520.93,0.268,Card,customer126@example.com,45520.93,33321.32
+ORD00291,2025-10-18,CUST0324,South,Online,Tablet,1.0,44784.66,0.164,UPI,customer291@example.com,44784.66,37439.98
+ORD00292,2025-10-19,CUST0107,West,Wholesale,Monitor,6.0,72339.0,0.032,Card,customer215@example.com,434034.0,420144.91
+ORD00293,2025-10-20,CUST0382,South,Retail,Laptop,2.0,84672.17,0.16,UPI,customer8@example.com,169344.34,142249.25
+ORD00294,2025-10-21,CUST0133,North,Online,Monitor,3.0,9425.4,0.257,Cash,customer136@example.com,28276.2,21009.22
+ORD00295,2025-10-22,CUST0219,West,Wholesale,Laptop,7.0,23323.01,0.225,Card,customer295@example.com,163261.07,126527.33
+ORD00296,2025-10-23,CUST0209,West,Online,Monitor,8.0,30620.69,0.087,Cash,customer191@example.com,244965.52,223653.52
+ORD00297,2025-10-24,CUST0340,South,Online,Laptop,7.0,40890.44,0.037,Net Banking,customer226@example.com,286233.08,275642.46
+ORD00298,2025-10-25,CUST0176,North,Online,Headphones,3.0,42159.46,0.27,UPI,customer106@example.com,126478.38,92329.22
+ORD00299,2025-10-26,CUST0114,North,Online,Phone,5.0,72826.91,0.256,Card,customer128@example.com,364134.55,270916.11
+ORD00300,2025-10-27,CUST0009,South,ONLINE ,Laptop,2.0,65577.84,0.016,Cash,customer53@example.com,131155.68,129057.19
+ORD00301,2025-10-28,CUST0146,South,Retail,Phone,,1945.79,0.247,Card,customer33@example.com,13620.53,10256.26
+ORD00302,2025-10-29,CUST0331,South,Online,Laptop,1.0,38867.59,0.029,Card,customer15@example.com,38867.59,37740.43
+ORD00303,2025-10-30,CUST0004,North,Retail,Laptop,6.0,52669.95,0.019,UPI,customer250@example.com,316019.7,310015.33
+ORD00304,2025-10-31,CUST0359,South,Wholesale,Tablet,5.0,39322.49,0.228,UPI,customer64@example.com,196612.45,151784.81
+ORD00305,2025-11-01,CUST0218,West,Retail,Phone,7.0,11409.12,0.161,Card,customer230@example.com,79863.84,67005.76
+ORD00306,2025-11-02,CUST0057,East,Retail,Phone,4.0,33996.18,0.124,Net Banking,customer382@example.com,135984.72,119122.61
+ORD00307,2025-11-03,CUST0121,South,Retail,Headphones,2.0,35196.65,0.271,Cash,,70393.3,51316.72
+ORD00308,2025-11-04,CUST0222,North,Wholesale,Laptop,7.0,16240.15,0.252,Net Banking,customer231@example.com,113681.05,85033.43
+ORD00309,2025-11-05,CUST0127,South,Online,Phone,6.0,64371.4,0.017,UPI,customer47@example.com,386228.4,379662.52
+ORD00310,2025-11-06,CUST0044, south ,Online,Laptop,4.0,27556.57,0.185,UPI,customer196@example.com,110226.28,89834.42
+ORD00311,2025-11-07,CUST0267,West,Online,Tablet,3.0,50207.77,0.232,Net Banking,customer357@example.com,150623.31,115678.7
+ORD00312,2025-11-08,CUST0269,West,Online,Phone,3.0,44006.56,0.165,Card,customer154@example.com,132019.68,110236.43
+ORD00313,2025-11-09,CUST0048,West,Online,Laptop,4.0,74624.2,0.295,UPI,customer331@example.com,298496.8,210440.24
+ORD00314,2025-11-10,CUST0113,West,Retail,Laptop,3.0,10678.56,0.206,Net Banking,customer284@example.com,32035.68,25436.33
+ORD00315,2025-11-11,CUST0098,West,Online,Headphones,3.0,10022.36,0.031,UPI,customer107@example.com,30067.08,29135.0
+ORD00316,2025-11-12,CUST0264,West,Wholesale,Laptop,3.0,25772.06,0.059,Net Banking,customer57@example.com,77316.18,72754.53
+ORD00317,2025-11-13,CUST0293,North,Online,Monitor,1.0,36852.35,0.248,UPI,customer7@example.com,36852.35,27712.97
+ORD00318,2025-11-14,CUST0291,North,Online,Headphones,8.0,25621.6,0.299,UPI,customer111@example.com,204972.8,143685.93
+ORD00319,2025-11-15,CUST0376,South,Online,Tablet,2.0,64953.79,0.03,Net Banking,customer134@example.com,129907.58,126010.35
+ORD00320,2025-11-16,CUST0308,South,Online,Phone,2.0,21111.75,0.03,Card,customer263@example.com,42223.5,40956.8
+ORD00321,2025-11-17,CUST0129,North,Online,Monitor,2.0,,0.229,Net Banking,customer230@example.com,15052.36,11605.37
+ORD00322,2025-11-18,CUST0044,West,Online,Headphones,8.0,35378.15,0.019,Card,customer192@example.com,283025.2,277647.72
+ORD00323,2025-11-19,CUST0246,East,Online,Laptop,4.0,65816.56,0.021,UPI,customer290@example.com,263266.24,257737.65
+ORD00324,2025-11-20,CUST0367,South,Online,Headphones,3.0,72350.07,0.267,Cash,customer309@example.com,217050.21,159097.8
+ORD00325,2025-11-21,CUST0391,North,Online,Headphones,4.0,62427.64,0.24,Cash,customer286@example.com,249710.56,189780.03
+ORD00326,2025-11-22,CUST0093,South,Online,Laptop,1.0,47575.11,0.264,Net Banking,customer359@example.com,47575.11,35015.28
+ORD00327,2025-11-23,CUST0095,North,Online,Laptop,3.0,61652.83,0.195,Net Banking,customer144@example.com,184958.49,148891.58
+ORD00328,2025-11-24,CUST0015,West,Online,Monitor,2.0,58029.62,0.097,Cash,customer330@example.com,116059.24,104801.49
+ORD00329,2025-11-25,CUST0057,East,Online,Laptop,7.0,20189.14,0.272,Cash,customer169@example.com,141323.98,102883.86
+ORD00330,2025-11-26,CUST0222,East,Online,Monitor,1.0,46971.74,0.09,UPI,customer74@example.com,46971.74,42744.28
+ORD00331,2025-11-27,CUST0219,South,Online,Laptop,4.0,65582.08,0.083,Net Banking,customer59@example.com,262328.32,240555.07
+ORD00332,2025-11-28,CUST0149,South,Retail,Monitor,7.0,,0.266,Cash,customer37@example.com,190359.82,139724.11
+ORD00333,2025-11-29,CUST0124,South,Wholesale,Phone,7.0,55708.83,0.204,Card,customer383@example.com,389961.81,310409.6
+ORD00334,2025-11-30,CUST0332,West,Wholesale,Laptop,5.0,41107.32,0.269,Net Banking,customer68@example.com,205536.6,150247.25
+ORD00335,2025-12-01,CUST0185,West,Online,Laptop,2.0,42942.4,0.047,UPI,customer335@example.com,85884.8,81848.21
+ORD00336,2025-12-02,CUST0324,North,Online,Laptop,3.0,7973.16,0.286,UPI,customer314@example.com,23919.48,17078.51
+ORD00337,2025-12-03,CUST0386,West,Online,Tablet,2.0,56745.28,0.184,UPI,customer176@example.com,113490.56,92608.3
+ORD00338,2025-12-04,CUST0127,North,Retail,Laptop,6.0,73630.41,0.2,Net Banking,customer366@example.com,441782.46,353425.97
+ORD00339,2025-12-05,CUST0082,West,Retail,Headphones,3.0,12322.16,0.274,UPI,customer364@example.com,36966.48,26837.66
+ORD00340,2025-12-06,CUST0382,North,Retail,Monitor,6.0,31340.84,0.114,UPI,customer371@example.com,188045.04,166607.91
+ORD00341,2025-12-07,CUST0254,South,Wholesale,Phone,6.0,4469.7,0.216,Card,customer199@example.com,26818.2,21025.47
+ORD00342,2025-12-08,CUST0117,West,Online,Headphones,8.0,2858.34,0.192,UPI,customer120@example.com,22866.72,18476.31
+ORD00343,2025-12-09,CUST0249,North,Retail,Monitor,3.0,84124.59,0.236,Card,customer18@example.com,252373.77,192813.56
+ORD00344,2025-12-10,CUST0207,South,Retail,Monitor,8.0,42122.36,0.269,Cash,,336978.88,246331.56
+ORD00345,2025-12-11,CUST0363,South,ONLINE ,Laptop,4.0,30444.68,0.204,Net Banking,customer350@example.com,121778.72,96935.86
+ORD00346,2025-12-12,CUST0103,South,Wholesale,Monitor,6.0,23618.34,0.02,UPI,customer215@example.com,141710.04,138875.84
+ORD00347,2025-12-13,CUST0397,East,Online,Tablet,6.0,83308.07,0.055,Net Banking,customer29@example.com,499848.42,472356.76
+ORD00348,2025-12-14,CUST0375,West,Wholesale,Headphones,7.0,21703.03,0.286,Net Banking,customer330@example.com,151921.21,108471.74
+ORD00349,2025-12-15,CUST0073,West,Retail,Tablet,4.0,61781.22,0.291,Card,customer120@example.com,247124.88,175211.54
+ORD00350,2025-12-16,CUST0066,South,Online,Monitor,7.0,24370.12,0.29,Cash,customer220@example.com,170590.84,121119.5
+ORD00351,2025-12-17,CUST0214,South,Retail,Phone,3.0,6316.94,0.011,Cash,customer264@example.com,18950.82,18742.36
+ORD00352,2025-12-18,CUST0018,,Online,Laptop,4.0,58189.37,0.115,UPI,customer59@example.com,232757.48,205990.37
+ORD00353,2025-12-19,CUST0120, south ,Retail,Laptop,4.0,488.05,0.228,Net Banking,customer26@example.com,1952.2,1507.1
+ORD00354,2025-12-20,CUST0175,North,Retail,Headphones,6.0,57552.11,0.226,UPI,customer32@example.com,345312.66,267272.0
+ORD00355,2025-12-21,CUST0388,West,Retail,Monitor,5.0,21544.38,0.026,Card,customer384@example.com,107721.9,104921.13
+ORD00356,2025-12-22,CUST0397,West,Wholesale,Phone,1.0,63507.72,0.183,Cash,customer383@example.com,63507.72,51885.81
+ORD00357,2025-12-23,CUST0061,West,Online,Monitor,7.0,65509.35,0.043,Card,customer171@example.com,458565.45,438847.14
+ORD00358,,CUST0357,South,Online,Laptop,7.0,61645.68,0.148,UPI,customer171@example.com,431519.76,367654.84
+ORD00359,2025-12-25,CUST0037,South,Online,Laptop,1.0,2422.52,0.072,Cash,customer163@example.com,2422.52,2248.1
+ORD00360,2025-12-26,CUST0300,South,Online,Tablet,8.0,59921.3,0.016,Cash,customer141@example.com,479370.4,471700.47
+ORD00361,2025-12-27,CUST0339,South,Online,Monitor,6.0,84165.83,0.024,UPI,customer218@example.com,504994.98,492875.1
+ORD00362,2025-12-28,CUST0357,South,Online,Headphones,1.0,20888.24,0.273,UPI,customer143@example.com,20888.24,15185.75
+ORD00363,2025-12-29,CUST0090,North,Online,Monitor,4.0,23564.3,0.223,Card,customer247@example.com,94257.2,73237.84
+ORD00364,2025-12-30,CUST0358,North,Online,Phone,7.0,69215.02,0.28,UPI,customer152@example.com,484505.14,348843.7
+ORD00365,2025-12-31,CUST0047,West,Wholesale,Headphones,3.0,13927.59,0.141,Cash,customer252@example.com,41782.77,35891.4
+ORD00366,2026-01-01,CUST0208,South,Online,Tablet,8.0,56268.41,0.124,Cash,customer378@example.com,450147.28,394329.02
+ORD00367,2026-01-02,CUST0188,West,Wholesale,Headphones,4.0,64262.98,0.108,UPI,customer83@example.com,257051.92,229290.31
+ORD00368,2026-01-03,CUST0127,North,Online,Laptop,2.0,3495.65,0.185,Card,customer26@example.com,6991.3,5697.91
+ORD00369,2026-01-04,CUST0009,South,Online,Laptop,3.0,,0.105,Cash,customer211@example.com,141677.88,126801.7
+ORD00370,2026-01-05,CUST0309,North,Online,Laptop,5.0,49098.01,0.224,Cash,,245490.05,190500.28
+ORD00371,2026-01-06,CUST0135,South,Online,Headphones,6.0,26036.44,0.24,Card,customer93@example.com,156218.64,118726.17
+ORD00372,2026-01-07,CUST0265,North,Online,Laptop,8.0,74532.58,0.263,Cash,,596260.64,439444.09
+ORD00373,2026-01-08,CUST0165,North,Online,Headphones,2.0,14126.76,0.073,Card,customer168@example.com,28253.52,26191.01
+ORD00374,2026-01-09,CUST0150,West,Online,Monitor,8.0,31179.08,0.158,UPI,customer220@example.com,249432.64,210022.28
+ORD00375,2026-01-10,CUST0355,South,Online,Laptop,5.0,72189.8,1.5,Cash,customer311@example.com,360949.0,336765.42
+ORD00376,2026-01-11,CUST0038,East,Retail,Headphones,2.0,16487.91,0.011,Cash,customer52@example.com,32975.82,32613.09
+ORD00377,2026-01-12,CUST0295,South,Online,Laptop,,69879.32,0.212,Cash,customer192@example.com,559034.56,440519.23
+ORD00378,2026-01-13,CUST0299,South,Retail,Laptop,3.0,7043.21,0.165,Net Banking,customer14@example.com,21129.63,17643.24
+ORD00379,2026-01-14,CUST0152,South,Online,Tablet,5.0,41763.24,0.217,Card,customer200@example.com,208816.2,163503.08
+ORD00380,2026-01-15,CUST0105,North,Wholesale,Phone,6.0,6726.74,0.026,Net Banking,customer90@example.com,40360.44,39311.07
+ORD00381,2026-01-16,CUST0003,West,Retail,Phone,1.0,57734.54,0.299,UPI,customer365@example.com,57734.54,40471.91
+ORD00382,2026-01-17,CUST0375,West,Wholesale,Laptop,2.0,67274.42,0.298,UPI,customer105@example.com,134548.84,94453.29
+ORD00383,2026-01-18,CUST0380,West,Retail,Monitor,6.0,72290.53,0.139,Net Banking,customer81@example.com,433743.18,373452.88
+ORD00384,2026-01-19,CUST0097,South,Online,Laptop,3.0,83413.85,0.26,UPI,customer6@example.com,250241.55,185178.75
+ORD00385,2026-01-20,CUST0013,North,Online,Phone,1.0,57236.13,0.073,Card,customer54@example.com,57236.13,53057.89
+ORD00386,2026-01-21,CUST0050,West,Online,Tablet,1.0,65451.09,0.221,Cash,customer87@example.com,65451.09,50986.4
+ORD00387,2026-01-22,CUST0028,South,Retail,Tablet,7.0,43162.44,0.264,Cash,customer92@example.com,302137.08,222372.89
+ORD00388,2026-01-23,CUST0333,North,Retail,Monitor,2.0,77613.18,0.244,Cash,customer296@example.com,155226.36,117351.13
+ORD00389,2026-01-24,CUST0357,South,Online,Phone,1.0,,0.244,Card,customer356@example.com,54844.15,41462.18
+ORD00390,2026-01-25,CUST0062,West,Wholesale,Monitor,5.0,75142.63,0.139,Cash,customer343@example.com,375713.15,323489.02
+ORD00391,2026-01-26,CUST0299,East,Online,Monitor,1.0,20281.01,0.246,Card,customer383@example.com,20281.01,15291.88
+ORD00392,2026-01-27,CUST0072,West,Retail,Phone,6.0,42398.85,0.207,Cash,customer360@example.com,254393.1,201733.73
+ORD00393,2026-01-28,CUST0147,West,Retail,Phone,5.0,62129.17,0.04,Cash,customer183@example.com,310645.85,298220.02
+ORD00394,2026-01-29,CUST0240,North,Online,Tablet,6.0,17510.4,0.034,Net Banking,customer156@example.com,105062.4,101490.28
+ORD00395,2026-01-30,CUST0288,West,Retail,Tablet,4.0,18239.91,0.232,Net Banking,customer260@example.com,72959.64,56033.0
+ORD00396,2026-01-31,CUST0350,South,Retail,Laptop,7.0,83141.32,0.188,Card,customer128@example.com,581989.24,472575.26
+ORD00397,2026-02-01,CUST0018,East,Online,Tablet,6.0,37139.77,0.156,Card,customer242@example.com,222838.62,188075.8
+ORD00398,2026-02-02,CUST0079,North,Online,Laptop,4.0,15740.68,0.272,Cash,customer400@example.com,62962.72,45836.86
+ORD00399,2026-02-03,CUST0113,West,Online,Tablet,1.0,28408.42,0.198,Net Banking,customer80@example.com,28408.42,22783.55
+ORD00400,2026-02-04,CUST0125,South,Retail,Headphones,3.0,33987.89,0.119,Card,customer308@example.com,101963.67,89829.99
+ORD00401,2026-02-05,CUST0400,North,Online,Tablet,2.0,53094.17,0.124,UPI,customer375@example.com,106188.34,93020.99
+ORD00402,2026-02-06,CUST0311,South,Wholesale,Monitor,1.0,78483.19,0.182,UPI,customer215@example.com,78483.19,64199.25
+ORD00403,2026-02-07,CUST0129,North,Wholesale,Phone,3.0,83864.85,0.228,UPI,customer143@example.com,251594.55,194230.99
+ORD00404,2026-02-08,CUST0389,North,Online,Headphones,2.0,55516.3,0.169,Cash,customer102@example.com,111032.6,92268.09
+ORD00405,2026-02-09,CUST0200,East,Online,Headphones,1.0,59598.43,0.153,UPI,customer68@example.com,59598.43,50479.87
+ORD00406,2026-02-10,CUST0201,,Retail,Headphones,3.0,27592.84,0.218,UPI,customer129@example.com,82778.52,64732.8
+ORD00407,2026-02-11,CUST0174,West,Retail,Monitor,5.0,72908.48,0.212,Net Banking,customer299@example.com,364542.4,287259.41
+ORD00408,2026-02-12,CUST0058,South,Online,Monitor,2.0,18786.63,0.249,UPI,customer207@example.com,37573.26,28217.52
+ORD00409,2026-02-13,CUST0374,East,Online,Tablet,3.0,9355.12,0.019,Card,customer89@example.com,28065.36,27532.12
+ORD00410,2026-02-14,CUST0006,South,Online,Headphones,1.0,82736.12,0.226,Net Banking,customer217@example.com,82736.12,64037.76
+ORD00411,2026-02-15,CUST0070,East,Wholesale,Headphones,1.0,73499.34,0.154,UPI,customer324@example.com,73499.34,62180.44
+ORD00412,2026-02-16,CUST0092,East,Online,Tablet,2.0,26053.56,0.022,Net Banking,customer6@example.com,52107.12,50960.76
+ORD00413,2026-02-17,CUST0112,South,Wholesale,Laptop,4.0,57503.2,0.204,Net Banking,customer9@example.com,230012.8,183090.19
+ORD00414,2026-02-18,CUST0053,West,Online,Laptop,6.0,39883.1,0.215,Cash,customer384@example.com,239298.6,187849.4
+ORD00415,2026-02-19,CUST0008,South,Wholesale,Phone,7.0,27702.8,0.157,Card,customer300@example.com,193919.6,163474.22
+ORD00416,2026-02-20,CUST0272,North,Online,Laptop,6.0,24625.44,0.238,Net Banking,customer231@example.com,147752.64,112587.51
+ORD00417,2026-02-21,CUST0388,East,Online,Phone,5.0,11864.72,0.09,Cash,customer363@example.com,59323.6,53984.48
+ORD00418,2026-02-22,CUST0049,West,Wholesale,Laptop,8.0,46849.78,0.061,UPI,customer236@example.com,374798.24,351935.55
+ORD00419,2026-02-23,CUST0119,North,Wholesale,Headphones,3.0,38154.41,0.105,Net Banking,customer209@example.com,114463.23,102444.59
+ORD00420,2026-02-24,CUST0203,,Online,Laptop,7.0,43706.58,0.123,Net Banking,customer85@example.com,305946.06,268314.69
+ORD00421,2026-02-25,CUST0372,West,Online,Monitor,8.0,18579.98,0.209,Net Banking,customer325@example.com,148639.84,117574.11
+ORD00422,2026-02-26,CUST0278,West,Online,Phone,5.0,79803.39,0.254,Card,customer306@example.com,399016.95,297666.64
+ORD00423,2026-02-27,CUST0307,West,Online,Laptop,7.0,-500.0,0.216,Cash,customer119@example.com,380847.18,298584.19
+ORD00424,2026-02-28,CUST0233,South,Online,Monitor,2.0,76501.2,0.052,UPI,customer295@example.com,153002.4,145046.28
+ORD00425,2026-03-01,CUST0167,East,Wholesale,Headphones,8.0,9599.8,0.11,Card,customer291@example.com,76798.4,68350.58
+ORD00426,2026-03-02,CUST0080,South,Online,Monitor,5.0,53074.33,0.048,UPI,customer39@example.com,265371.65,252633.81
+ORD00427,2026-03-03,CUST0346,West,Retail,Headphones,2.0,72256.94,0.206,Card,customer65@example.com,144513.88,114744.02
+ORD00428,2026-03-04,CUST0322,South,Online,Tablet,1.0,28362.44,0.074,Card,customer238@example.com,28362.44,26263.62
+ORD00429,2026-03-05,CUST0011,East,Online,Monitor,6.0,16868.87,0.158,Cash,customer250@example.com,101213.22,85221.53
+ORD00430,2026-03-06,CUST0287,South,Retail,Laptop,4.0,22784.05,0.238,Cash,customer264@example.com,91136.2,69445.78
+ORD00431,,CUST0034,East,Online,Headphones,3.0,23453.84,0.201,UPI,customer150@example.com,70361.52,56218.85
+ORD00432,2026-03-08,CUST0296,East,Retail,Monitor,4.0,38205.39,0.09,Card,customer335@example.com,152821.56,139067.62
+ORD00433,2026-03-09,CUST0331,South,Online,Phone,8.0,27942.82,0.1,Net Banking,customer179@example.com,223542.56,201188.3
+ORD00434,2026-03-10,CUST0053,West,Wholesale,Phone,4.0,23313.35,0.196,Cash,customer83@example.com,93253.4,74975.73
+ORD00435,2026-03-11,CUST0174,South,Retail,Monitor,1.0,55246.57,0.165,Cash,customer47@example.com,55246.57,46130.89
+ORD00436,,CUST0050,East,Wholesale,Laptop,3.0,4839.19,0.029,Card,customer352@example.com,14517.57,14096.56
+ORD00437,2026-03-13,CUST0227,South,Online,Headphones,2.0,29161.79,0.262,Card,customer283@example.com,58323.58,43042.8
+ORD00438,2026-03-14,CUST0372,South,Online,Phone,6.0,58737.5,0.154,Card,customer185@example.com,352425.0,298151.55
+ORD00439,2026-03-15,CUST0033,South,Online,Laptop,7.0,15235.68,0.142,Card,customer84@example.com,106649.76,91505.49
+ORD00440,2026-03-16,CUST0160,North,Online,Phone,7.0,19051.54,0.06,Net Banking,customer39@example.com,133360.78,125359.13
+ORD00441,2026-03-17,CUST0390,North,Online,Headphones,6.0,17336.43,0.113,UPI,customer62@example.com,104018.58,92264.48
+ORD00442,2026-03-18,CUST0121,East,Online,Phone,7.0,428.39,0.1,Cash,customer43@example.com,2998.73,2698.86
+ORD00443,2026-03-19,CUST0053,East,Online,Tablet,4.0,40454.44,0.081,Net Banking,customer212@example.com,161817.76,148710.52
+ORD00444,2026-03-20,CUST0196,East,Online,Headphones,6.0,3647.86,0.17,Net Banking,customer80@example.com,21887.16,18166.34
+ORD00445,2026-03-21,CUST0204,North,Online,Laptop,1.0,23454.36,0.139,UPI,customer52@example.com,23454.36,20194.2
+ORD00446,2026-03-22,CUST0266,South,Online,Monitor,5.0,84560.11,0.267,UPI,customer114@example.com,422800.55,309912.8
+ORD00447,2026-03-23,CUST0126,North,Online,Phone,5.0,78092.24,0.282,UPI,customer280@example.com,390461.2,280351.14
+ORD00448,2026-03-24,CUST0383,West,Retail,Monitor,1.0,18556.17,0.066,Card,customer199@example.com,18556.17,17331.46
+ORD00449,2026-03-25,CUST0209,West,Online,Laptop,5.0,26591.71,0.03,Net Banking,customer62@example.com,132958.55,128969.79
+ORD00450,2026-03-26,CUST0115,South,Online,Laptop,6.0,39602.59,0.236,Cash,customer300@example.com,237615.54,181538.27
+ORD00451,2026-03-27,CUST0385,East,Online,Monitor,3.0,71829.61,0.298,UPI,customer196@example.com,215488.83,151273.16
+ORD00452,2026-03-28,CUST0370,North,Retail,Headphones,5.0,68293.98,0.259,Cash,customer75@example.com,341469.9,253029.2
+ORD00453,2026-03-29,CUST0200,South,Online,Headphones,3.0,-500.0,0.007,Cash,customer277@example.com,33109.02,32877.26
+ORD00454,2026-03-30,CUST0010,North,Retail,Monitor,3.0,10884.6,0.075,Card,customer398@example.com,32653.8,30204.76
+ORD00455,2026-03-31,CUST0239,South,Wholesale,Tablet,2.0,35626.39,0.013,Cash,customer217@example.com,71252.78,70326.49
+ORD00456,2026-04-01,CUST0223,East,Online,Laptop,3.0,74003.57,0.246,Net Banking,customer65@example.com,222010.71,167396.08
+ORD00457,2026-04-02,CUST0060,West,Wholesale,Phone,7.0,75018.5,0.174,Cash,customer124@example.com,525129.5,433756.97
+ORD00458,2026-04-03,CUST0254,North,Retail,Monitor,-2.0,9438.52,0.154,Cash,customer240@example.com,75508.16,63879.9
+ORD00459,2026-04-04,CUST0337,South,Online,Phone,6.0,48964.27,0.166,Card,customer400@example.com,293785.62,245017.21
+ORD00460,2026-04-05,CUST0043,East,Online,Tablet,5.0,13527.91,0.076,Cash,customer372@example.com,67639.55,62498.94
+ORD00461,2026-04-06,CUST0290,West,Retail,Laptop,5.0,58430.85,0.18,Net Banking,customer374@example.com,292154.25,239566.48
+ORD00462,2026-04-07,CUST0057,East,Wholesale,Tablet,4.0,77926.07,0.009,UPI,customer334@example.com,311704.28,308898.94
+ORD00463,2026-04-08,CUST0300,South,Online,Phone,4.0,38846.22,0.194,Cash,customer230@example.com,155384.88,125240.21
+ORD00464,2026-04-09,CUST0168,East,Online,Laptop,5.0,7382.96,0.22,Cash,customer260@example.com,36914.8,28793.54
+ORD00465,2026-04-10,CUST0003,South,Retail,Laptop,7.0,49383.87,0.202,Card,customer294@example.com,345687.09,275858.3
+ORD00466,2026-04-11,CUST0387,West,Online,Tablet,4.0,34930.94,0.1,UPI,customer287@example.com,139723.76,125751.38
+ORD00467,2026-04-12,CUST0067,South,Retail,Phone,5.0,68992.58,0.248,Net Banking,customer256@example.com,344962.9,259412.1
+ORD00468,2026-04-13,CUST0239,East,Online,Laptop,4.0,29160.16,0.215,Net Banking,customer54@example.com,116640.64,91562.9
+ORD00469,2026-04-14,CUST0073,North,Retail,Tablet,3.0,74410.05,0.038,UPI,customer352@example.com,223230.15,214747.4
+ORD00470,2026-04-15,CUST0374,South,Wholesale,Laptop,3.0,23518.74,0.059,UPI,customer4@example.com,70556.22,66393.4
+ORD00471,2026-04-16,CUST0296,West,Retail,Laptop,1.0,13683.87,0.191,Net Banking,customer171@example.com,13683.87,11070.25
+ORD00472,2026-04-17,CUST0322,East,Retail,Laptop,4.0,26293.56,0.087,Card,customer174@example.com,105174.24,96024.08
+ORD00473,2026-04-18,CUST0173,South,Retail,Tablet,6.0,3305.62,0.036,UPI,customer399@example.com,19833.72,19119.71
+ORD00474,2026-04-19,CUST0187,West,Retail,Headphones,6.0,24157.47,0.046,Card,customer36@example.com,144944.82,138277.36
+ORD00475,2026-04-20,CUST0254,West,Wholesale,Phone,8.0,56228.96,0.05,Card,customer191@example.com,449831.68,427340.1
+ORD00476,2026-04-21,CUST0314,South,Online,Phone,1.0,12394.25,0.143,Cash,customer144@example.com,12394.25,10621.87
+ORD00477,2026-04-22,CUST0339,South,Retail,Phone,7.0,,0.182,UPI,customer40@example.com,68439.28,55983.33
+ORD00478,2026-04-23,CUST0008,South,Online,Phone,7.0,11556.41,0.053,Net Banking,customer90@example.com,80894.87,76607.44
+ORD00479,2026-04-24,CUST0266,East,Wholesale,Monitor,4.0,6914.75,0.214,Net Banking,customer169@example.com,27659.0,21739.97
+ORD00480,2026-04-25,CUST0044,South,Retail,Phone,3.0,74387.89,0.084,Net Banking,customer367@example.com,223163.67,204417.92
+ORD00481,2026-04-26,CUST0116,South,Online,Monitor,3.0,80269.34,0.093,Cash,customer156@example.com,240808.02,218412.87
+ORD00482,2026-04-27,CUST0332,West,Online,Headphones,,4291.4,0.067,Cash,customer353@example.com,25748.4,24023.26
+ORD00483,2026-04-28,CUST0101,West,Online,Headphones,7.0,64690.08,0.236,Cash,customer294@example.com,452830.56,345962.55
+ORD00484,2026-04-29,CUST0319,West,Retail,Tablet,6.0,62749.9,0.288,Net Banking,customer328@example.com,376499.4,268067.57
+ORD00485,2026-04-30,CUST0186,West,Online,Monitor,5.0,84738.38,0.148,Card,customer342@example.com,423691.9,360985.5
+ORD00486,2026-05-01,CUST0094,West,Online,Headphones,6.0,29797.25,0.013,Cash,customer286@example.com,178783.5,176459.31
+ORD00487,2026-05-02,CUST0134,West,Wholesale,Monitor,1.0,24518.34,0.078,Card,customer294@example.com,24518.34,22605.91
+ORD00488,2026-05-03,CUST0213,West,Retail,Phone,5.0,38703.4,0.047,UPI,customer62@example.com,193517.0,184421.7
+ORD00489,2026-05-04,CUST0307,South,Online,Laptop,1.0,72859.09,0.253,UPI,customer287@example.com,72859.09,54425.74
+ORD00490,2026-05-05,CUST0243,South,Online,Laptop,8.0,62025.45,0.025,Cash,customer20@example.com,496203.6,483798.51
+ORD00491,2026-05-06,CUST0374,South,Wholesale,Headphones,8.0,40272.96,0.29,Net Banking,customer295@example.com,322183.68,228750.41
+ORD00492,2026-05-07,CUST0348,East,Retail,Tablet,5.0,21052.24,0.177,Card,customer262@example.com,105261.2,86629.97
+ORD00493,2026-05-08,CUST0302,South,Retail,Phone,3.0,61891.88,0.155,Cash,customer303@example.com,185675.64,156895.92
+ORD00494,2026-05-09,CUST0242,South,Online,Phone,6.0,72685.7,0.254,Card,customer257@example.com,436114.2,325341.19
+ORD00495,2026-05-10,CUST0116,East,Online,Phone,6.0,34205.87,0.008,Card,customer148@example.com,205235.22,203593.34
+ORD00496,2026-05-11,CUST0166,South,ONLINE ,Headphones,6.0,56945.76,0.233,UPI,customer148@example.com,341674.56,262064.39
+ORD00497,2026-05-12,CUST0048,North,Retail,Monitor,5.0,34227.95,0.035,Cash,customer239@example.com,171139.75,165149.86
+ORD00498,2026-05-13,CUST0150,West,Online,Headphones,2.0,40854.47,0.252,Card,customer190@example.com,81708.94,61118.29
+ORD00499,2026-05-14,CUST0371,West,Online,Phone,1.0,44783.66,0.159,UPI,customer137@example.com,44783.66,37663.06
+ORD00500,2026-05-15,CUST0171,North,Retail,Tablet,3.0,66015.19,0.018,Net Banking,customer196@example.com,198045.57,194480.75
+ORD00501,2026-05-16,CUST0046,North,Wholesale,Laptop,5.0,83095.88,0.25,UPI,customer215@example.com,415479.4,311609.55
+ORD00502,2026-05-17,CUST0261,South,Retail,Headphones,4.0,37965.6,0.008,Net Banking,customer96@example.com,151862.4,150647.5
+ORD00503,2026-05-18,CUST0386,West,Online,Tablet,5.0,29326.97,0.042,Net Banking,customer256@example.com,146634.85,140476.19
+ORD00504,2026-05-19,CUST0347,West,Online,Tablet,3.0,31974.48,0.239,UPI,customer126@example.com,95923.44,72997.74
+ORD00505,2026-05-20,CUST0110,North,Online,Tablet,8.0,11683.71,0.139,Cash,customer108@example.com,93469.68,80477.39
+ORD00506,2026-05-21,CUST0182,West,Online,Phone,3.0,25485.86,0.264,Cash,customer168@example.com,76457.58,56272.78
+ORD00507,2026-05-22,CUST0213,North,Online,Headphones,7.0,7667.77,0.191,UPI,customer42@example.com,53674.39,43422.58
+ORD00508,2026-05-23,CUST0100,South,Online,Tablet,4.0,36571.25,0.187,UPI,customer242@example.com,146285.0,118929.7
+ORD00509,2026-05-24,CUST0108,West,Retail,Monitor,4.0,14516.79,0.088,UPI,customer294@example.com,58067.16,52957.25
+ORD00510,2026-05-25,CUST0095,North,Wholesale,Laptop,5.0,29673.33,0.04,Card,customer383@example.com,148366.65,142431.98
+ORD00511,2026-05-26,CUST0398,North,Wholesale,Phone,3.0,67526.36,0.288,Card,customer114@example.com,202579.08,144236.3
+ORD00512,2026-05-27,CUST0299,South,Online,Headphones,2.0,21167.78,0.031,UPI,customer216@example.com,42335.56,41023.16
+ORD00513,2026-05-28,CUST0337,East,Online,Laptop,,52146.88,0.159,Net Banking,customer202@example.com,208587.52,175422.1
+ORD00514,2026-05-29,CUST0327,West,Online,Laptop,7.0,76635.01,1.5,Card,customer293@example.com,536445.07,492456.57
+ORD00515,2026-05-30,CUST0384,West,Online,Headphones,2.0,48340.56,0.079,Card,customer250@example.com,96681.12,89043.31
+ORD00516,2026-05-31,CUST0043,North,Online,Phone,4.0,16754.54,0.178,UPI,customer323@example.com,67018.16,55088.93
+ORD00517,2026-06-01,CUST0353,North,Online,Phone,6.0,29534.46,0.239,Cash,customer341@example.com,177206.76,134854.34
+ORD00518,2026-06-02,CUST0027,West,Retail,Tablet,6.0,50324.75,0.233,Card,customer46@example.com,301948.5,231594.5
+ORD00519,2026-06-03,CUST0191,South,Online,Laptop,4.0,43234.63,0.261,Card,customer143@example.com,172938.52,127801.57
+ORD00520,2026-06-04,CUST0238,West,Wholesale,Laptop,1.0,12930.67,0.088,Card,customer262@example.com,12930.67,11792.77
+ORD00521,2026-06-05,CUST0144,East,Online,Laptop,1.0,38171.31,0.14,UPI,customer218@example.com,38171.31,32827.33
+ORD00522,2026-06-06,CUST0059,North,Online,Laptop,4.0,46320.6,0.003,Card,customer193@example.com,185282.4,184726.55
+ORD00523,2026-06-07,CUST0077, south ,Online,Laptop,7.0,22979.71,0.224,Net Banking,customer70@example.com,160857.97,124825.78
+ORD00524,2026-06-08,CUST0330,North,Online,Monitor,1.0,52193.51,0.091,Net Banking,customer229@example.com,52193.51,47443.9
+ORD00525,2026-06-09,CUST0128,South,Online,Phone,8.0,6289.05,0.168,UPI,customer297@example.com,50312.4,41859.92
+ORD00526,2026-06-10,CUST0125,South,Wholesale,Laptop,,28843.79,0.051,Card,customer16@example.com,173062.74,164236.54
+ORD00527,2026-06-11,CUST0370,South,Online,Laptop,1.0,68432.03,0.246,Card,customer237@example.com,68432.03,51597.75
+ORD00528,2026-06-12,CUST0058,East,Online,Tablet,3.0,22298.46,0.245,UPI,customer363@example.com,66895.38,50506.01
+ORD00529,2026-06-13,CUST0367,East,Retail,Headphones,2.0,51578.22,0.263,UPI,customer230@example.com,103156.44,76026.3
+ORD00530,2026-06-14,CUST0369,West,Online,Phone,8.0,35059.02,0.014,Cash,customer382@example.com,280472.16,276545.55
+ORD00531,2026-06-15,CUST0240,West,Retail,Laptop,5.0,27138.35,0.298,UPI,customer142@example.com,135691.75,95255.61
+ORD00532,2026-06-16,CUST0067,South,Online,Phone,3.0,77900.55,0.074,UPI,customer2@example.com,233701.65,216407.73
+ORD00533,2026-06-17,CUST0063,North,Retail,Tablet,3.0,29407.1,0.093,UPI,customer273@example.com,88221.3,80016.72
+ORD00534,2026-06-18,CUST0114,East,Online,Laptop,5.0,20384.62,0.075,Cash,customer86@example.com,101923.1,94278.87
+ORD00535,2026-06-19,CUST0231,West,Online,Headphones,1.0,77322.36,0.08,Cash,customer4@example.com,77322.36,71136.57
+ORD00536,2026-06-20,CUST0062,South,Retail,Monitor,3.0,63494.19,0.166,Card,customer73@example.com,190482.57,158862.46
+ORD00537,2026-06-21,CUST0183,South,Wholesale,Phone,2.0,58064.35,0.072,UPI,customer374@example.com,116128.7,107767.43
+ORD00538,2026-06-22,CUST0047,South,ONLINE ,Headphones,5.0,4543.13,0.118,Cash,customer313@example.com,22715.65,20035.2
+ORD00539,2026-06-23,CUST0217,North,Retail,Phone,6.0,11456.5,0.197,Cash,customer111@example.com,68739.0,55197.42
+ORD00540,2026-06-24,CUST0009,East,Online,Laptop,4.0,54385.48,0.251,Cash,customer240@example.com,217541.92,162938.9
+ORD00541,2026-06-25,CUST0284,South,Online,Headphones,2.0,18078.49,0.208,Cash,customer136@example.com,36156.98,28636.33
+ORD00542,2026-06-26,CUST0023,West,Online,Headphones,3.0,19450.26,0.178,Cash,customer71@example.com,58350.78,47964.34
+ORD00543,2026-06-27,CUST0078,West,Retail,Phone,7.0,66304.08,0.044,UPI,customer396@example.com,464128.56,443706.9
+ORD00544,2026-06-28,CUST0070,West,Online,Tablet,2.0,24553.55,0.245,Cash,customer326@example.com,49107.1,37075.86
+ORD00545,2026-06-29,CUST0333,South,Retail,Laptop,2.0,6409.87,0.011,UPI,customer146@example.com,12819.74,12678.72
+ORD00546,2026-06-30,CUST0022,South,Online,Monitor,1.0,,0.079,UPI,customer142@example.com,3433.96,3162.68
+ORD00547,2026-07-01,CUST0172,West,Wholesale,Monitor,7.0,37865.02,0.017,Card,customer327@example.com,265055.14,260549.2
+ORD00548,2026-07-02,CUST0237,West,Retail,Monitor,1.0,52589.93,0.2,UPI,customer185@example.com,52589.93,42071.94
+ORD00549,2026-07-03,CUST0207,South,Online,Tablet,5.0,73901.14,0.111,Card,customer151@example.com,369505.7,328490.57
+ORD00550,2026-07-04,CUST0273,West,Online,Monitor,8.0,9729.59,0.196,Card,customer155@example.com,77836.72,62580.72
+ORD00551,2026-07-05,CUST0322,North,Online,Tablet,6.0,16998.35,0.104,UPI,customer179@example.com,101990.1,91383.13
+ORD00552,2026-07-06,CUST0158,West,Wholesale,Headphones,4.0,45197.62,0.137,Cash,customer209@example.com,180790.48,156022.18
+ORD00553,2026-07-07,CUST0332,North,Online,Laptop,2.0,31171.77,0.137,Net Banking,customer17@example.com,62343.54,53802.48
+ORD00554,2026-07-08,CUST0128,North,Online,Tablet,1.0,41196.8,0.014,Card,customer193@example.com,41196.8,40620.04
+ORD00555,2026-07-09,CUST0394,South,Online,Tablet,2.0,78577.15,0.129,Net Banking,,157154.3,136881.4
+ORD00556,2026-07-10,CUST0202,North,Retail,Tablet,-2.0,46475.08,0.192,UPI,customer110@example.com,371800.64,300414.92
+ORD00557,2026-07-11,CUST0295,North,Online,Laptop,2.0,35489.96,0.164,Cash,customer143@example.com,70979.92,59339.21
+ORD00558,2026-07-12,CUST0351,North,Online,Phone,1.0,84106.09,0.023,Cash,customer170@example.com,84106.09,82171.65
+ORD00559,2026-07-13,CUST0318,South,Wholesale,Headphones,7.0,5870.51,0.2,Net Banking,customer147@example.com,41093.57,32874.86
+ORD00560,2026-07-14,CUST0341,West,Online,Laptop,4.0,79253.4,0.093,Card,customer364@example.com,317013.6,287531.34
+ORD00561,2026-07-15,CUST0215,North,Retail,Monitor,3.0,42815.67,0.004,Net Banking,customer212@example.com,128447.01,127933.22
+ORD00562,2026-07-16,CUST0018,East,Online,Monitor,6.0,42992.97,0.047,Card,customer202@example.com,257957.82,245833.8
+ORD00563,2026-07-17,CUST0198,West,Online,Tablet,5.0,78394.28,0.149,Net Banking,customer106@example.com,391971.4,333567.66
+ORD00564,2026-07-18,CUST0073,North,Wholesale,Laptop,8.0,43294.97,0.093,Cash,customer367@example.com,346359.76,314148.3
+ORD00565,2026-07-19,CUST0356,North,Retail,Laptop,4.0,37461.16,0.208,UPI,customer10@example.com,149844.64,118676.95
+ORD00566,2026-07-20,CUST0095,West,Retail,Phone,6.0,23416.16,0.072,UPI,customer221@example.com,140496.96,130381.18
+ORD00567,2026-07-21,CUST0092,West,Online,Laptop,8.0,56118.84,0.232,Card,,448950.72,344794.15
+ORD00568,2026-07-22,CUST0100,South,Online,Laptop,4.0,48570.46,0.086,Net Banking,customer308@example.com,194281.84,177573.6
+ORD00569,2026-07-23,CUST0258,West,Online,Laptop,3.0,18494.34,0.186,Cash,customer152@example.com,55483.02,45163.18
+ORD00570,2026-07-24,CUST0229,North,Online,Laptop,8.0,60401.8,0.24,Net Banking,customer118@example.com,483214.4,367242.94
+ORD00571,2026-07-25,CUST0380,South,Online,Headphones,2.0,54871.95,0.116,Cash,customer24@example.com,109743.9,97013.61
+ORD00572,2026-07-26,CUST0167,East,Online,Monitor,1.0,33984.31,0.014,Net Banking,customer317@example.com,33984.31,33508.53
+ORD00573,2026-07-27,CUST0113,South,Online,Laptop,5.0,722.54,0.161,Net Banking,customer159@example.com,3612.7,3031.06
+ORD00574,2026-07-28,CUST0020,,Online,Monitor,8.0,38153.09,0.299,UPI,customer106@example.com,305224.72,213962.53
+ORD00575,2026-07-29,CUST0003,South,Online,Laptop,1.0,862.82,0.291,Cash,customer338@example.com,862.82,611.74
+ORD00576,2026-07-30,CUST0150,West,Online,Tablet,7.0,6698.62,0.066,UPI,customer8@example.com,46890.34,43795.58
+ORD00577,2026-07-31,CUST0371,South,Wholesale,Laptop,7.0,36801.13,0.227,Net Banking,customer188@example.com,257607.91,199130.91
+ORD00578,2026-08-01,CUST0210,South,Retail,Laptop,8.0,7284.52,0.103,Cash,customer65@example.com,58276.16,52273.72
+ORD00579,2026-08-02,CUST0358,North,Online,Laptop,4.0,23685.08,0.048,UPI,customer51@example.com,94740.32,90192.78
+ORD00580,2026-08-03,CUST0041,North,Retail,Tablet,3.0,55837.34,0.2,Cash,customer9@example.com,167512.02,134009.62
+ORD00581,2026-08-04,CUST0038,West,Retail,Tablet,5.0,26474.29,0.15,UPI,customer75@example.com,132371.45,112515.73
+ORD00582,2026-08-05,CUST0334,North,Online,Phone,2.0,84800.95,0.162,Cash,customer379@example.com,169601.9,142126.39
+ORD00583,2026-08-06,CUST0043,North,Online,Monitor,7.0,77914.97,0.248,UPI,customer179@example.com,545404.79,410144.4
+ORD00584,2026-08-07,CUST0021,North,Online,Monitor,6.0,49896.48,0.101,UPI,customer400@example.com,299378.88,269141.61
+ORD00585,2026-08-08,CUST0162,North,Online,Monitor,4.0,82202.08,0.2,Net Banking,customer107@example.com,328808.32,263046.66
+ORD00586,2026-08-09,CUST0370,West,Retail,Tablet,5.0,73827.66,0.11,Card,customer305@example.com,369138.3,328533.09
+ORD00587,2026-08-10,CUST0276,South,Wholesale,Tablet,6.0,27344.76,0.013,Net Banking,customer36@example.com,164068.56,161935.67
+ORD00588,2026-08-11,CUST0040,West,Online,Tablet,5.0,63803.32,0.113,Card,customer44@example.com,319016.6,282967.72
+ORD00589,2026-08-12,CUST0335,North,Retail,Phone,7.0,11932.81,0.285,Card,customer7@example.com,83529.67,59723.71
+ORD00590,2026-08-13,CUST0338,East,Online,Tablet,8.0,58297.28,0.145,Card,customer360@example.com,466378.24,398753.4
+ORD00591,2026-08-14,CUST0321,South,Retail,Laptop,8.0,41920.08,0.032,Card,customer269@example.com,335360.64,324629.1
+ORD00592,2026-08-15,CUST0362,South,Retail,Headphones,5.0,1774.32,0.206,Card,customer298@example.com,8871.6,7044.05
+ORD00593,2026-08-16,CUST0096,West,Online,Phone,6.0,23563.55,0.289,Net Banking,customer371@example.com,141381.3,100522.1
+ORD00594,2026-08-17,CUST0392,West,Online,Monitor,3.0,81223.1,0.272,Net Banking,customer133@example.com,243669.3,177391.25
+ORD00595,2026-08-18,CUST0129,West,Retail,Headphones,1.0,27085.14,0.172,Cash,customer290@example.com,27085.14,22426.5
+ORD00596,2026-08-19,CUST0321,North,Wholesale,Tablet,4.0,-500.0,0.113,Card,,62840.48,55739.51
+ORD00597,2026-08-20,CUST0232,South,Online,Headphones,7.0,16224.54,0.174,Net Banking,customer218@example.com,113571.78,93810.29
+ORD00598,2026-08-21,CUST0312,East,Online,Tablet,2.0,40915.4,0.245,Cash,customer265@example.com,81830.8,61782.25
+ORD00599,2026-08-22,CUST0252,South,Online,Laptop,5.0,71680.26,0.258,Cash,customer188@example.com,358401.3,265933.76
+ORD00600,2026-08-23,CUST0257,East,Retail,Laptop,2.0,64514.85,0.246,Net Banking,customer10@example.com,129029.7,97288.39
+ORD00601,2026-08-24,CUST0247,East,Retail,Laptop,4.0,37329.52,0.137,UPI,customer31@example.com,149318.08,128861.5
+ORD00602,2026-08-25,CUST0312,South,Retail,Headphones,2.0,18018.73,0.036,UPI,customer201@example.com,36037.46,34740.11
+ORD00603,2026-08-26,CUST0296,West,Retail,Tablet,6.0,4249.39,0.171,Net Banking,customer228@example.com,25496.34,21136.47
+ORD00604,2026-08-27,CUST0054,East,ONLINE ,Phone,7.0,39511.66,0.047,Cash,customer293@example.com,276581.62,263582.28
+ORD00605,2026-08-28,CUST0331,North,Retail,Tablet,7.0,69320.73,0.018,Cash,customer229@example.com,485245.11,476510.7
+ORD00606,2026-08-29,CUST0215,North,Online,Phone,6.0,62117.58,0.15,Cash,customer76@example.com,372705.48,316799.66
+ORD00607,2026-08-30,CUST0130,East,Retail,Headphones,2.0,34938.05,0.197,Net Banking,customer147@example.com,69876.1,56110.51
+ORD00608,2026-08-31,CUST0206,South,Online,Headphones,5.0,50691.58,0.256,UPI,customer178@example.com,253457.9,188572.68
+ORD00609,2026-09-01,CUST0387,South,Online,Laptop,1.0,37278.27,0.235,Card,customer394@example.com,37278.27,28517.88
+ORD00610,2026-09-02,CUST0344,South,Wholesale,Monitor,3.0,49363.71,0.257,UPI,customer214@example.com,148091.13,110031.71
+ORD00611,2026-09-03,CUST0334,West,ONLINE ,Phone,5.0,-500.0,0.228,Cash,customer254@example.com,220784.1,170445.33
+ORD00612,2026-09-04,CUST0186,West,Wholesale,Laptop,6.0,57993.82,0.211,Net Banking,customer295@example.com,347962.92,274542.74
+ORD00613,2026-09-05,CUST0314,East,Online,Headphones,1.0,43327.55,0.003,UPI,customer145@example.com,43327.55,43197.57
+ORD00614,2026-09-06,CUST0155,South,Online,Laptop,7.0,79972.72,0.188,Cash,customer386@example.com,559809.04,454564.94
+ORD00615,2026-09-07,CUST0275,South,Online,Phone,4.0,36582.59,0.036,Net Banking,customer270@example.com,146330.36,141062.47
+ORD00616,2026-09-08,CUST0256,South,Online,Laptop,8.0,1697.32,0.018,Net Banking,customer340@example.com,13578.56,13334.15
+ORD00617,2026-09-09,CUST0100,South,Online,Tablet,5.0,20359.02,0.047,Net Banking,customer300@example.com,101795.1,97010.73
+ORD00618,2026-09-10,CUST0107,East,Online,Tablet,5.0,42726.37,0.247,Net Banking,customer249@example.com,213631.85,160864.78
+ORD00619,2026-09-11,CUST0025,East,Online,Phone,6.0,46109.41,0.223,Cash,customer13@example.com,276656.46,214962.07
+ORD00620,2026-09-12,CUST0056,North,Wholesale,Laptop,7.0,47109.37,0.285,UPI,customer234@example.com,329765.59,235782.4
+ORD00621,2026-09-13,CUST0174,,Online,Laptop,2.0,60836.84,0.294,UPI,customer52@example.com,121673.68,85901.62
+ORD00622,2026-09-14,CUST0192,North,Online,Headphones,5.0,23598.97,0.268,Cash,customer242@example.com,117994.85,86372.23
+ORD00623,2026-09-15,CUST0067,West,Retail,Headphones,1.0,56634.1,0.04,Card,customer281@example.com,56634.1,54368.74
+ORD00624,2026-09-16,CUST0167,East,Online,Headphones,4.0,59946.33,0.264,Cash,customer219@example.com,239785.32,176482.0
+ORD00625,2026-09-17,CUST0242,North,Wholesale,Tablet,7.0,35164.92,0.252,Cash,customer124@example.com,246154.44,184123.52
+ORD00626,2026-09-18,CUST0094,West,Retail,Tablet,7.0,34393.61,0.261,Cash,customer24@example.com,240755.27,177918.14
+ORD00627,2026-09-19,CUST0136,South,Online,Monitor,3.0,15495.98,0.046,UPI,customer269@example.com,46487.94,44349.49
+ORD00628,2026-09-20,CUST0148,South,Retail,Monitor,4.0,35394.03,0.035,Cash,customer280@example.com,141576.12,136620.96
+ORD00629,2026-09-21,CUST0203,West,Retail,Tablet,5.0,66954.0,0.277,Card,customer192@example.com,334770.0,242038.71
+ORD00630,2026-09-22,CUST0147,North,Retail,Phone,4.0,77294.56,0.052,Cash,customer287@example.com,309178.24,293100.97
+ORD00631,2026-09-23,CUST0295,North,Retail,Tablet,2.0,50599.36,0.111,Net Banking,customer312@example.com,101198.72,89965.66
+ORD00632,2026-09-24,CUST0131,East,Retail,Laptop,3.0,25691.7,0.137,Net Banking,customer205@example.com,77075.1,66515.81
+ORD00633,2026-09-25,CUST0174,North,Retail,Laptop,4.0,58105.82,0.037,Net Banking,customer20@example.com,232423.28,223823.62
+ORD00634,2026-09-26,CUST0152,East,Online,Monitor,5.0,63003.38,0.006,UPI,customer349@example.com,315016.9,313126.8
+ORD00635,2026-09-27,CUST0074,North,Retail,Headphones,8.0,28471.81,0.298,Card,customer187@example.com,227774.48,159897.68
+ORD00636,2026-09-28,CUST0275,North,Wholesale,Laptop,5.0,70317.28,0.263,Cash,customer269@example.com,351586.4,259119.18
+ORD00637,2026-09-29,CUST0095,North,Retail,Laptop,4.0,6588.35,0.274,Card,customer365@example.com,26353.4,19132.57
+ORD00638,2026-09-30,CUST0119,South,Retail,Laptop,6.0,1260.3,0.085,UPI,customer146@example.com,7561.8,6919.05
+ORD00639,2026-10-01,CUST0318,North,Online,Monitor,7.0,10759.48,0.066,Cash,customer249@example.com,75316.36,70345.48
+ORD00640,2026-10-02,CUST0380,North,Retail,Phone,4.0,13556.11,0.128,Cash,customer8@example.com,54224.44,47283.71
+ORD00641,2026-10-03,CUST0269,West,Wholesale,Phone,4.0,74751.34,0.136,Cash,customer355@example.com,299005.36,258340.63
+ORD00642,2026-10-04,CUST0367,South,Online,Laptop,2.0,36324.7,0.002,Net Banking,customer24@example.com,72649.4,72504.1
+ORD00643,2026-10-05,CUST0342,South,Online,Headphones,7.0,23622.97,0.234,Card,customer217@example.com,165360.79,126666.37
+ORD00644,2026-10-06,CUST0193,North,Online,Tablet,7.0,36671.21,0.299,Net Banking,customer141@example.com,256698.47,179945.63
+ORD00645,2026-10-07,CUST0309,South,Online,Monitor,2.0,33773.28,0.159,Cash,customer15@example.com,67546.56,56806.66
+ORD00646,2026-10-08,CUST0132,South,Retail,Monitor,3.0,25868.73,1.5,UPI,customer185@example.com,77606.19,68603.87
+ORD00647,2026-10-09,CUST0185,East,Online,Laptop,3.0,12023.2,0.118,UPI,customer375@example.com,36069.6,31813.39
+ORD00648,2026-10-10,CUST0215,North,Online,Headphones,8.0,55873.24,0.029,Cash,customer67@example.com,446985.92,434023.33
+ORD00649,2026-10-11,CUST0385,West,Retail,Tablet,1.0,11913.56,0.08,Cash,customer117@example.com,11913.56,10960.48
+ORD00650,2026-10-12,CUST0340,West,Retail,Monitor,2.0,65989.68,0.151,UPI,customer76@example.com,131979.36,112050.48
+ORD00651,2026-10-13,CUST0196,North,Retail,Phone,3.0,17422.89,0.13,Card,customer50@example.com,52268.67,45473.74
+ORD00652,2026-10-14,CUST0262,North,Retail,Headphones,5.0,62260.58,0.164,Card,customer93@example.com,311302.9,260249.22
+ORD00653,2026-10-15,CUST0081,North,Retail,Headphones,2.0,68542.86,0.255,UPI,customer229@example.com,137085.72,102128.86
+ORD00654,2026-10-16,CUST0322,East,Retail,Tablet,5.0,10958.85,0.068,UPI,customer313@example.com,54794.25,51068.24
+ORD00655,2026-10-17,CUST0222,North,Retail,Laptop,6.0,7693.03,0.008,Cash,customer277@example.com,46158.18,45788.91
+ORD00656,2026-10-18,CUST0214,West,Online,Headphones,7.0,80731.34,0.011,Net Banking,customer309@example.com,565119.38,558903.07
+ORD00657,2026-10-19,CUST0307,West,Retail,Headphones,1.0,39546.91,0.04,Card,customer287@example.com,39546.91,37965.03
+ORD00658,2026-10-20,CUST0254,West,Online,Tablet,2.0,53699.43,0.171,UPI,customer154@example.com,107398.86,89033.65
+ORD00659,2026-10-21,CUST0029,South,Online,Tablet,1.0,2319.0,0.242,Card,customer361@example.com,2319.0,1757.8
+ORD00660,2026-10-22,CUST0116,West,Online,Phone,8.0,23942.82,0.266,Net Banking,customer69@example.com,191542.56,140592.24
+ORD00661,2026-10-23,CUST0071,North,Wholesale,Laptop,6.0,43131.91,0.191,Cash,customer280@example.com,258791.46,209362.29
+ORD00662,2026-10-24,CUST0294,South,Retail,Headphones,5.0,75368.38,0.121,Card,customer45@example.com,376841.9,331244.03
+ORD00663,2026-10-25,CUST0015,South,Online,Tablet,7.0,23327.35,0.046,UPI,customer307@example.com,163291.45,155780.04
+ORD00664,2026-10-26,CUST0081,West,Retail,Phone,5.0,65969.95,0.12,Cash,customer35@example.com,329849.75,290267.78
+ORD00665,2026-10-27,CUST0239,East,Online,Monitor,2.0,56406.32,0.1,Net Banking,customer87@example.com,112812.64,101531.38
+ORD00666,2026-10-28,CUST0278, south ,Retail,Laptop,5.0,10107.67,0.261,Cash,customer157@example.com,50538.35,37347.84
+ORD00667,2026-10-29,CUST0202,North,Retail,Laptop,6.0,25184.21,0.146,UPI,customer278@example.com,151105.26,129043.89
+ORD00668,2026-10-30,CUST0345,West,Retail,Phone,1.0,20485.19,0.068,Cash,customer19@example.com,20485.19,19092.2
+ORD00669,2026-10-31,CUST0368,South,Retail,Tablet,5.0,37809.96,0.087,Cash,customer103@example.com,189049.8,172602.47
+ORD00670,2026-11-01,CUST0053,South,Online,Phone,4.0,54131.04,0.041,Cash,customer134@example.com,216524.16,207646.67
+ORD00671,2026-11-02,CUST0382,West,Online,Laptop,1.0,37038.98,0.276,Card,customer293@example.com,37038.98,26816.22
+ORD00672,2026-11-03,CUST0246,South,Wholesale,Phone,3.0,21050.02,0.015,Cash,customer385@example.com,63150.06,62202.81
+ORD00673,2026-11-04,CUST0255,South,Retail,Phone,4.0,59256.14,0.004,Card,customer246@example.com,237024.56,236076.46
+ORD00674,2026-11-05,CUST0039,East,Online,Tablet,3.0,49825.48,0.055,Net Banking,customer204@example.com,149476.44,141255.24
+ORD00675,2026-11-06,CUST0249,North,Online,Tablet,3.0,44309.92,0.243,Net Banking,customer135@example.com,132929.76,100627.83
+ORD00676,2026-11-07,CUST0291,South,Online,Headphones,6.0,47281.62,0.157,Cash,customer330@example.com,283689.72,239150.43
+ORD00677,2026-11-08,CUST0233,North,Online,Headphones,,19133.89,0.188,Cash,customer43@example.com,76535.56,62146.87
+ORD00678,2026-11-09,CUST0034,North,Online,Phone,4.0,57948.49,0.107,Card,customer52@example.com,231793.96,206992.01
+ORD00679,2026-11-10,CUST0210,West,Online,Headphones,7.0,33151.92,0.021,Net Banking,customer81@example.com,232063.44,227190.11
+ORD00680,2026-11-11,CUST0375,East,Wholesale,Tablet,1.0,31117.55,0.257,UPI,customer108@example.com,31117.55,23120.34
+ORD00681,2026-11-12,CUST0290,South,Online,Laptop,3.0,13025.0,0.058,UPI,customer185@example.com,39075.0,36808.65
+ORD00682,2026-11-13,CUST0055,South,Online,Phone,1.0,50872.28,0.01,Cash,customer379@example.com,50872.28,50363.56
+ORD00683,2026-11-14,CUST0384,South,Online,Monitor,8.0,51365.54,0.172,Net Banking,customer261@example.com,410924.32,340245.34
+ORD00684,2026-11-15,CUST0384,East,Online,Headphones,,29156.45,0.025,UPI,customer154@example.com,58312.9,56855.08
+ORD00685,2026-11-16,CUST0068,West,Retail,Phone,7.0,73136.31,0.029,Cash,customer85@example.com,511954.17,497107.5
+ORD00686,2026-11-17,CUST0321,West,Online,Laptop,2.0,71918.01,0.24,Cash,customer260@example.com,143836.02,109315.38
+ORD00687,2026-11-18,CUST0163,South,Retail,Laptop,3.0,9581.45,1.5,UPI,customer102@example.com,28744.35,24518.93
+ORD00688,2026-11-19,CUST0238,South,Retail,Laptop,5.0,59185.0,0.072,Cash,customer391@example.com,295925.0,274618.4
+ORD00689,2026-11-20,CUST0179,South,Online,Monitor,7.0,33688.11,0.105,Net Banking,customer192@example.com,235816.77,211056.01
+ORD00690,2026-11-21,CUST0314,East,Retail,Tablet,2.0,84975.86,0.219,UPI,customer221@example.com,169951.72,132732.29
+ORD00691,2026-11-22,CUST0399,South,Wholesale,Tablet,2.0,19398.25,0.02,Net Banking,customer362@example.com,38796.5,38020.57
+ORD00692,2026-11-23,CUST0319,East,Online,Monitor,,24096.37,0.035,Net Banking,customer123@example.com,192770.96,186023.98
+ORD00693,2026-11-24,CUST0373,South,Online,Headphones,3.0,37774.3,0.185,Net Banking,customer189@example.com,113322.9,92358.16
+ORD00694,2026-11-25,CUST0379,South,Wholesale,Monitor,2.0,23096.74,0.182,Cash,customer213@example.com,46193.48,37786.27
+ORD00695,2026-11-26,CUST0037,South,Wholesale,Laptop,6.0,58927.24,0.292,Net Banking,customer109@example.com,353563.44,250322.92
+ORD00696,2026-11-27,CUST0102,South,Online,Tablet,1.0,41058.87,0.112,Cash,customer22@example.com,41058.87,36460.28
+ORD00697,2026-11-28,CUST0289,North,Retail,Headphones,7.0,19047.39,0.02,Net Banking,customer114@example.com,133331.73,130665.1
+ORD00698,2026-11-29,CUST0237,North,Online,Monitor,8.0,43214.56,0.161,Cash,customer45@example.com,345716.48,290056.13
+ORD00699,2026-11-30,CUST0021,East,Retail,Phone,7.0,75585.88,0.192,Net Banking,customer271@example.com,529101.16,427513.74
+ORD00700,2026-12-01,CUST0039,South,Online,Phone,-2.0,67426.29,0.042,Net Banking,customer3@example.com,202278.87,193783.16
+ORD00701,2026-12-02,CUST0209,North,Online,Headphones,1.0,42575.87,0.166,Net Banking,customer127@example.com,42575.87,35508.28
+ORD00702,2026-12-03,CUST0247,East,Retail,Laptop,4.0,24770.9,0.059,Cash,customer354@example.com,99083.6,93237.67
+ORD00703,2026-12-04,CUST0068,West,Wholesale,Tablet,3.0,15577.39,0.253,Cash,customer228@example.com,46732.17,34908.93
+ORD00704,2026-12-05,CUST0069,South,Retail,Laptop,8.0,74705.11,0.251,Net Banking,customer269@example.com,597640.88,447633.02
+ORD00705,2026-12-06,CUST0052,West,Online,Headphones,6.0,60465.63,0.129,UPI,customer268@example.com,362793.78,315993.38
+ORD00706,2026-12-07,CUST0226,West,Online,Laptop,8.0,48783.62,0.29,Card,customer120@example.com,390268.96,277090.96
+ORD00707,2026-12-08,CUST0004,East,Wholesale,Laptop,7.0,74794.14,0.294,Net Banking,customer253@example.com,523558.98,369632.64
+ORD00708,2026-12-09,CUST0229,East,Wholesale,Phone,6.0,10651.08,0.039,Cash,customer89@example.com,63906.48,61414.13
+ORD00709,2026-12-10,CUST0191,North,Online,Phone,1.0,58122.72,0.11,UPI,customer255@example.com,58122.72,51729.22
+ORD00710,2026-12-11,CUST0187,West,Retail,Tablet,1.0,18694.7,0.18,Cash,customer274@example.com,18694.7,15329.65
+ORD00711,2026-12-12,CUST0272,South,Online,Phone,1.0,10556.88,0.025,Card,customer351@example.com,10556.88,10292.96
+ORD00712,2026-12-13,CUST0210,West,ONLINE ,Phone,5.0,39763.76,0.115,UPI,customer368@example.com,198818.8,175954.64
+ORD00713,2026-12-14,CUST0292,East,Online,Tablet,2.0,33142.81,0.078,UPI,customer10@example.com,66285.62,61115.34
+ORD00714,2026-12-15,CUST0306,North,Online,Tablet,8.0,80020.35,0.286,UPI,customer120@example.com,640162.8,457076.24
+ORD00715,2026-12-16,CUST0369,North,Online,Headphones,2.0,27774.87,0.123,Net Banking,customer219@example.com,55549.74,48717.12
+ORD00716,2026-12-17,CUST0320,East,Retail,Tablet,8.0,69331.48,0.229,Cash,customer129@example.com,554651.84,427636.57
+ORD00717,2026-12-18,CUST0208,East,Online,Tablet,6.0,,0.116,Card,customer248@example.com,382429.26,338067.47
+ORD00718,2026-12-19,CUST0197,North,Online,Monitor,1.0,56889.76,0.04,UPI,customer342@example.com,56889.76,54614.17
+ORD00719,2026-12-20,CUST0095,West,Online,Laptop,1.0,78261.9,0.259,Card,customer104@example.com,78261.9,57992.07
+ORD00720,2026-12-21,CUST0240,West,Online,Monitor,4.0,34880.82,0.0,Net Banking,customer358@example.com,139523.28,139523.28
+ORD00721,2026-12-22,CUST0056,South,Online,Headphones,3.0,33335.67,0.017,UPI,customer353@example.com,100007.01,98306.89
+ORD00722,2026-12-23,CUST0373,South,Retail,Phone,3.0,13974.2,0.109,UPI,customer366@example.com,41922.6,37353.04
+ORD00723,2026-12-24,CUST0339,North,Online,Laptop,5.0,23693.26,0.206,UPI,customer30@example.com,118466.3,94062.24
+ORD00724,2026-12-25,CUST0048,West,Retail,Phone,,74823.08,0.103,Card,customer118@example.com,149646.16,134232.61
+ORD00725,2026-12-26,CUST0315,South,Wholesale,Phone,2.0,40506.45,0.02,Net Banking,customer50@example.com,81012.9,79392.64
+ORD00726,2026-12-27,CUST0047,West,Online,Tablet,6.0,29245.56,0.095,Cash,customer49@example.com,175473.36,158803.39
+ORD00727,2026-12-28,CUST0289,South,Wholesale,Headphones,8.0,18643.89,0.073,UPI,,149151.12,138263.09
+ORD00728,2026-12-29,CUST0036,East,Wholesale,Tablet,3.0,41401.89,0.002,UPI,customer176@example.com,124205.67,123957.26
+ORD00729,2026-12-30,CUST0196,South,Retail,Laptop,8.0,61015.72,0.16,Cash,customer35@example.com,488125.76,410025.64
+ORD00730,2026-12-31,CUST0264,North,Retail,Phone,3.0,24618.48,0.035,Card,customer119@example.com,73855.44,71270.5
+ORD00731,2027-01-01,CUST0292,West,Retail,Monitor,3.0,64490.7,0.086,Net Banking,customer393@example.com,193472.1,176833.5
+ORD00732,2027-01-02,CUST0168,South,Retail,Phone,1.0,53661.54,0.192,Cash,customer354@example.com,53661.54,43358.52
+ORD00733,2027-01-03,CUST0369,South,Retail,Tablet,4.0,67017.17,0.218,Card,customer375@example.com,268068.68,209629.71
+ORD00734,2027-01-04,CUST0310,West,Online,Monitor,4.0,21589.5,0.079,Cash,customer15@example.com,86358.0,79535.72
+ORD00735,2027-01-05,CUST0084,West,Wholesale,Phone,6.0,53766.53,0.099,Net Banking,customer265@example.com,322599.18,290661.86
+ORD00736,2027-01-06,CUST0269,West,Retail,Monitor,2.0,13363.69,0.074,Card,customer254@example.com,26727.38,24749.55
+ORD00737,2027-01-07,CUST0293,North,Retail,Phone,2.0,31145.41,0.287,Cash,customer54@example.com,62290.82,44413.35
+ORD00738,2027-01-08,CUST0134,East,Online,Laptop,4.0,61667.08,0.057,Cash,customer363@example.com,246668.32,232608.23
+ORD00739,2027-01-09,CUST0296,West,Online,Phone,1.0,53820.73,0.055,Net Banking,customer162@example.com,53820.73,50860.59
+ORD00740,2027-01-10,CUST0360,South,Online,Tablet,2.0,16252.41,0.134,Cash,customer391@example.com,32504.82,28149.17
+ORD00741,2027-01-11,CUST0327,North,Online,Laptop,6.0,-500.0,0.057,Cash,customer46@example.com,438052.26,413083.28
+ORD00742,2027-01-12,CUST0306,West,Online,Headphones,8.0,4866.16,0.047,Net Banking,customer261@example.com,38929.28,37099.6
+ORD00743,2027-01-13,CUST0254,South,Online,Tablet,5.0,50735.01,0.029,Net Banking,customer53@example.com,253675.05,246318.47
+ORD00744,2027-01-14,CUST0109,East,Online,Laptop,2.0,83630.41,0.192,UPI,customer380@example.com,167260.82,135146.74
+ORD00745,2027-01-15,CUST0319,West,Online,Headphones,8.0,45341.88,0.184,Cash,customer244@example.com,362735.04,295991.79
+ORD00746,2027-01-16,CUST0146,East,Online,Headphones,5.0,68126.87,0.195,Card,customer31@example.com,340634.35,274210.65
+ORD00747,2027-01-17,CUST0213,South,Wholesale,Laptop,6.0,50732.07,0.232,Net Banking,customer86@example.com,304392.42,233773.38
+ORD00748,2027-01-18,CUST0126, south ,Online,Laptop,2.0,66638.43,0.098,Net Banking,customer144@example.com,133276.86,120215.73
+ORD00749,2027-01-19,CUST0126,South,Online,Phone,5.0,55846.04,0.276,UPI,customer6@example.com,279230.2,202162.66
+ORD00750,2027-01-20,CUST0064,North,Online,Tablet,1.0,58854.33,0.22,Cash,customer4@example.com,58854.33,45906.38
+ORD00751,2027-01-21,CUST0385,West,Online,Monitor,6.0,19634.21,0.241,Net Banking,customer371@example.com,117805.26,89414.19
+ORD00752,2027-01-22,CUST0060,West,Online,Tablet,2.0,63145.14,0.216,Card,customer393@example.com,126290.28,99011.58
+ORD00753,2027-01-23,CUST0035,South,Retail,Monitor,8.0,20489.07,0.108,Cash,customer215@example.com,163912.56,146210.0
+ORD00754,2027-01-24,CUST0375,South,Wholesale,Laptop,1.0,83361.2,0.085,Net Banking,customer362@example.com,83361.2,76275.5
+ORD00755,2027-01-25,CUST0223,West,Online,Monitor,6.0,19632.19,0.127,Net Banking,customer263@example.com,117793.14,102833.41
+ORD00756,2027-01-26,CUST0176,North,Retail,Headphones,2.0,20385.3,0.029,Card,customer12@example.com,40770.6,39588.25
+ORD00757,2027-01-27,CUST0295,South,Online,Tablet,6.0,73036.68,0.135,Net Banking,customer286@example.com,438220.08,379060.37
+ORD00758,2027-01-28,CUST0154,,Online,Tablet,4.0,20918.75,0.013,Net Banking,customer8@example.com,83675.0,82587.23
+ORD00759,2027-01-29,CUST0052,East,Online,Phone,8.0,30900.42,0.001,Card,customer327@example.com,247203.36,246956.16
+ORD00760,2027-01-30,CUST0292,North,Online,Headphones,6.0,60844.29,0.279,Cash,customer147@example.com,365065.74,263212.4
+ORD00761,2027-01-31,CUST0071,East,Retail,Laptop,3.0,13788.07,0.207,Cash,customer57@example.com,41364.21,32801.82
+ORD00762,2027-02-01,CUST0222,South,Retail,Phone,1.0,13815.42,0.169,Net Banking,customer104@example.com,13815.42,11480.61
+ORD00763,2027-02-02,CUST0380,East,Retail,Laptop,5.0,41520.24,0.102,Card,customer274@example.com,207601.2,186425.88
+ORD00764,2027-02-03,CUST0375,North,Online,Headphones,4.0,20978.93,0.171,Net Banking,customer339@example.com,83915.72,69566.13
+ORD00765,2027-02-04,CUST0145,South,Retail,Tablet,1.0,20298.45,0.267,Cash,customer229@example.com,20298.45,14878.76
+ORD00766,2027-02-05,CUST0313,South,Online,Headphones,5.0,1132.07,0.196,UPI,customer65@example.com,5660.35,4550.92
+ORD00767,2027-02-06,CUST0246,North,Online,Monitor,2.0,31708.56,0.181,UPI,customer361@example.com,63417.12,51938.62
+ORD00768,2027-02-07,CUST0192,North,Online,Tablet,2.0,27289.91,0.138,Net Banking,customer317@example.com,54579.82,47047.8
+ORD00769,2027-02-08,CUST0056,North,Retail,Tablet,1.0,2987.34,0.104,Net Banking,customer164@example.com,2987.34,2676.66
+ORD00770,2027-02-09,CUST0151,South,Wholesale,Phone,3.0,52937.39,0.21,UPI,customer222@example.com,158812.17,125461.61
+ORD00771,2027-02-10,CUST0261,North,Online,Tablet,2.0,53396.36,0.294,Net Banking,customer386@example.com,106792.72,75395.66
+ORD00772,2027-02-11,CUST0395,West,Retail,Monitor,1.0,6343.26,0.127,Cash,customer151@example.com,6343.26,5537.67
+ORD00773,2027-02-12,CUST0002,South,Retail,Headphones,4.0,27187.57,0.118,Card,customer11@example.com,108750.28,95917.75
+ORD00774,2027-02-13,CUST0288,West,Retail,Tablet,2.0,74232.99,0.128,Cash,customer59@example.com,148465.98,129462.33
+ORD00775,2027-02-14,CUST0339,West,Online,Headphones,2.0,49630.44,0.128,Net Banking,customer241@example.com,99260.88,86555.49
+ORD00776,2027-02-15,CUST0381,North,Retail,Headphones,4.0,35223.66,0.297,Card,customer400@example.com,140894.64,99048.93
+ORD00777,2027-02-16,CUST0170,East,Retail,Tablet,1.0,39720.88,0.212,Card,customer296@example.com,39720.88,31300.05
+ORD00778,2027-02-17,CUST0048,West,Wholesale,Tablet,8.0,17980.9,0.108,Card,customer248@example.com,143847.2,128311.7
+ORD00779,2027-02-18,CUST0109,East,Online,Laptop,4.0,69075.77,0.111,Cash,customer130@example.com,276303.08,245633.44
+ORD00780,2027-02-19,CUST0341,South,Wholesale,Phone,8.0,77720.5,0.129,Card,customer176@example.com,621764.0,541556.44
+ORD00781,2027-02-20,CUST0352,South,Online,Headphones,8.0,77437.71,0.011,Net Banking,customer16@example.com,619501.68,612687.16
+ORD00782,2027-02-21,CUST0255,North,Retail,Laptop,8.0,19306.05,0.158,Card,customer149@example.com,154448.4,130045.55
+ORD00783,2027-02-22,CUST0050,South,Online,Phone,5.0,26654.16,0.243,Card,customer250@example.com,133270.8,100886.0
+ORD00784,,CUST0049,West,Online,Monitor,-2.0,13946.72,0.198,UPI,customer363@example.com,55786.88,44741.08
+ORD00785,2027-02-24,CUST0192,West,Online,Phone,6.0,26354.58,0.06,Net Banking,customer369@example.com,158127.48,148639.83
+ORD00786,2027-02-25,CUST0236,North,Online,Headphones,1.0,28521.97,0.218,Net Banking,customer329@example.com,28521.97,22304.18
+ORD00787,2027-02-26,CUST0013,East,Online,Monitor,7.0,53942.4,0.216,UPI,customer9@example.com,377596.8,296035.89
+ORD00788,2027-02-27,CUST0275,South,Online,Laptop,3.0,16403.57,0.079,Cash,customer325@example.com,49210.71,45323.06
+ORD00789,2027-02-28,CUST0218,West,Online,Phone,1.0,78176.95,0.187,Net Banking,customer88@example.com,78176.95,63557.86
+ORD00790,2027-03-01,CUST0005,North,Online,Monitor,2.0,9077.37,0.183,Net Banking,customer247@example.com,18154.74,14832.42
+ORD00791,2027-03-02,CUST0039,West,Retail,Headphones,2.0,932.22,0.252,Card,customer379@example.com,1864.44,1394.6
+ORD00792,2027-03-03,CUST0182,West,Wholesale,Headphones,1.0,72721.11,0.041,Net Banking,customer356@example.com,72721.11,69739.54
+ORD00793,2027-03-04,CUST0290,North,Retail,Headphones,6.0,59924.11,0.058,Net Banking,customer266@example.com,359544.66,338691.07
+ORD00794,2027-03-05,CUST0331,North,Online,Laptop,1.0,30431.21,0.146,Cash,customer120@example.com,30431.21,25988.25
+ORD00795,2027-03-06,CUST0173,West,Online,Monitor,7.0,50759.05,0.013,Cash,customer209@example.com,355313.35,350694.28
+ORD00796,2027-03-07,CUST0119,North,Wholesale,Laptop,4.0,19273.01,0.125,UPI,customer282@example.com,77092.04,67455.53
+ORD00797,2027-03-08,CUST0388,South,Online,Laptop,6.0,14604.18,0.236,Net Banking,customer206@example.com,87625.08,66945.56
+ORD00798,2027-03-09,CUST0184,West,Online,Monitor,3.0,40232.77,0.045,Net Banking,customer162@example.com,120698.31,115266.89
+ORD00799,2027-03-10,CUST0127,East,Wholesale,Tablet,2.0,30247.35,0.138,Cash,customer162@example.com,60494.7,52146.43
+ORD00800,2027-03-11,CUST0177,South,Wholesale,Monitor,2.0,52429.22,0.297,Cash,customer240@example.com,104858.44,73715.48
+ORD00801,2027-03-12,CUST0005,South,Online,Headphones,6.0,18816.33,0.152,UPI,customer15@example.com,112897.98,95737.49
+ORD00802,2027-03-13,CUST0121,North,Retail,Laptop,6.0,56466.83,0.149,Cash,customer400@example.com,338800.98,288319.63
+ORD00803,2027-03-14,CUST0207,West,Online,Tablet,3.0,65264.83,0.168,Card,customer41@example.com,195794.49,162901.02
+ORD00804,2027-03-15,CUST0368,South,Retail,Headphones,3.0,14455.75,0.056,Net Banking,customer394@example.com,43367.25,40938.68
+ORD00805,2027-03-16,CUST0296,North,Online,Tablet,8.0,4062.6,0.044,Cash,customer15@example.com,32500.8,31070.76
+ORD00806,2027-03-17,CUST0313,South,Online,Tablet,7.0,37561.07,0.203,Cash,customer206@example.com,262927.49,209553.21
+ORD00807,2027-03-18,CUST0218,West,Retail,Tablet,4.0,65871.14,0.119,Card,customer168@example.com,263484.56,232129.9
+ORD00808,2027-03-19,CUST0045,North,Online,Headphones,2.0,55438.51,0.087,Cash,customer230@example.com,110877.02,101230.72
+ORD00809,2027-03-20,CUST0157,West,Retail,Laptop,3.0,,0.009,Card,customer174@example.com,179292.87,177679.23
+ORD00810,2027-03-21,CUST0399,East,Online,Headphones,5.0,34450.35,0.254,Net Banking,customer359@example.com,172251.75,128499.81
+ORD00811,2027-03-22,CUST0018,West,Wholesale,Headphones,5.0,20238.14,0.01,Cash,customer7@example.com,101190.7,100178.79
+ORD00812,2027-03-23,CUST0352,West,Retail,Headphones,2.0,45365.08,0.225,UPI,customer395@example.com,90730.16,70315.87
+ORD00813,2027-03-24,CUST0274,West,Online,Tablet,1.0,17649.56,0.115,Net Banking,customer276@example.com,17649.56,15619.86
+ORD00814,2027-03-25,CUST0114,West,Retail,Tablet,4.0,61825.26,0.18,Net Banking,customer312@example.com,247301.04,202786.85
+ORD00815,2027-03-26,CUST0312,North,Online,Phone,7.0,17023.21,0.074,Card,customer56@example.com,119162.47,110344.45
+ORD00816,2027-03-27,CUST0335,West,Online,Phone,2.0,25005.44,0.047,Card,customer27@example.com,50010.88,47660.37
+ORD00817,2027-03-28,CUST0018,,ONLINE ,Headphones,4.0,43229.02,0.16,UPI,customer159@example.com,172916.08,145249.51
+ORD00818,2027-03-29,CUST0043,South,Wholesale,Tablet,2.0,41550.0,0.209,Card,customer130@example.com,83100.0,65732.1
+ORD00819,2027-03-30,CUST0267,West,Retail,Monitor,2.0,51211.9,0.059,Cash,customer314@example.com,102423.8,96380.8
+ORD00820,2027-03-31,CUST0400,West,Wholesale,Laptop,5.0,37379.69,0.131,Cash,customer359@example.com,186898.45,162414.75
+ORD00821,2027-04-01,CUST0010,East,Wholesale,Monitor,3.0,78183.42,0.133,Cash,customer171@example.com,234550.26,203355.08
+ORD00822,2027-04-02,CUST0267,South,Wholesale,Monitor,3.0,71450.42,0.065,Card,customer308@example.com,214351.26,200418.43
+ORD00823,2027-04-03,CUST0055,South,Online,Headphones,8.0,74766.95,0.17,Net Banking,customer24@example.com,598135.6,496452.55
+ORD00824,2027-04-04,CUST0261,South,Wholesale,Laptop,2.0,53638.58,0.044,Net Banking,customer297@example.com,107277.16,102556.96
+ORD00825,2027-04-05,CUST0250, south ,Retail,Tablet,2.0,54103.42,0.153,Cash,customer40@example.com,108206.84,91651.19
+ORD00826,2027-04-06,CUST0037,,Online,Tablet,8.0,51918.67,0.034,Card,customer268@example.com,415349.36,401227.48
+ORD00827,2027-04-07,CUST0273,North,Retail,Tablet,5.0,37162.94,0.146,UPI,customer153@example.com,185814.7,158685.75
+ORD00828,2027-04-08,CUST0359,North,Online,Laptop,1.0,27616.27,0.093,Cash,customer167@example.com,27616.27,25047.96
+ORD00829,2027-04-09,CUST0346,West,Online,Tablet,4.0,50463.04,0.136,Cash,customer111@example.com,201852.16,174400.27
+ORD00830,2027-04-10,CUST0012,South,Online,Phone,-2.0,2511.27,0.13,Card,customer162@example.com,12556.35,10924.02
+ORD00831,2027-04-11,CUST0099,West,Online,Monitor,3.0,981.19,0.272,Net Banking,customer350@example.com,2943.57,2142.92
+ORD00832,2027-04-12,CUST0097,East,Online,Phone,5.0,72441.48,0.147,Net Banking,,362207.4,308962.91
+ORD00833,2027-04-13,CUST0182,North,Wholesale,Tablet,6.0,4279.8,0.246,Cash,customer137@example.com,25678.8,19361.82
+ORD00834,2027-04-14,CUST0058,North,Retail,Monitor,3.0,44773.91,0.068,UPI,customer118@example.com,134321.73,125187.85
+ORD00835,2027-04-15,CUST0342,North,Online,Laptop,7.0,52408.71,0.106,Cash,customer204@example.com,366860.97,327973.71
+ORD00836,2027-04-16,CUST0311,West,Online,Monitor,4.0,17125.19,0.023,Card,customer274@example.com,68500.76,66925.24
+ORD00837,2027-04-17,CUST0324,North,Online,Monitor,8.0,76173.62,0.126,Cash,customer73@example.com,609388.96,532605.95
+ORD00838,2027-04-18,CUST0080,South,Online,Laptop,1.0,16441.61,0.201,Card,customer291@example.com,16441.61,13136.85
+ORD00839,2027-04-19,CUST0006,West,Retail,Laptop,3.0,75224.19,0.251,Card,customer380@example.com,225672.57,169028.75
+ORD00840,2027-04-20,CUST0365,West,Online,Headphones,6.0,64937.13,0.17,Cash,customer338@example.com,389622.78,323386.91
+ORD00841,2027-04-21,CUST0116,South,Retail,Phone,8.0,20728.89,0.192,Cash,customer220@example.com,165831.12,133991.54
+ORD00842,2027-04-22,CUST0263,North,Retail,Headphones,2.0,13110.49,0.053,Net Banking,customer128@example.com,26220.98,24831.27
+ORD00843,2027-04-23,CUST0364,North,Retail,Tablet,8.0,27119.1,0.011,Cash,customer130@example.com,216952.8,214566.32
+ORD00844,2027-04-24,CUST0015,North,Wholesale,Phone,2.0,34036.52,0.238,Net Banking,customer297@example.com,68073.04,51871.66
+ORD00845,,CUST0003,North,Online,Phone,4.0,21155.67,0.05,Net Banking,customer182@example.com,84622.68,80391.55
+ORD00846,2027-04-26,CUST0003,East,Wholesale,Monitor,3.0,84906.17,0.027,UPI,customer43@example.com,254718.51,247841.11
+ORD00847,2027-04-27,CUST0063,West,Retail,Laptop,4.0,19790.07,0.281,Net Banking,customer272@example.com,79160.28,56916.24
+ORD00848,2027-04-28,CUST0021,South,Retail,Tablet,8.0,70663.24,0.289,UPI,customer56@example.com,565305.92,401932.51
+ORD00849,2027-04-29,CUST0328,East,Retail,Phone,6.0,13819.32,0.185,Cash,customer395@example.com,82915.92,67576.47
+ORD00850,2027-04-30,CUST0243,North,Retail,Laptop,7.0,83327.71,0.114,Card,customer167@example.com,583293.97,516798.46
+ORD00851,2027-05-01,CUST0393,West,Wholesale,Phone,3.0,19440.56,0.25,Card,customer137@example.com,58321.68,43741.26
+ORD00852,2027-05-02,CUST0321,East,Online,Tablet,8.0,36045.94,0.061,Cash,customer23@example.com,288367.52,270777.1
+ORD00853,2027-05-03,CUST0386,West,Retail,Monitor,4.0,47632.45,0.129,UPI,customer68@example.com,190529.8,165951.46
+ORD00854,2027-05-04,CUST0096,West,Retail,Laptop,6.0,,0.107,Cash,customer380@example.com,63193.14,56431.47
+ORD00855,2027-05-05,CUST0116,South,Online,Headphones,6.0,69493.82,0.274,Card,customer215@example.com,416962.92,302715.08
+ORD00856,2027-05-06,CUST0340,North,Wholesale,Headphones,6.0,23602.13,0.276,UPI,customer361@example.com,141612.78,102527.65
+ORD00857,2027-05-07,CUST0098,South,Online,Monitor,5.0,46845.7,0.195,Cash,customer383@example.com,234228.5,188553.94
+ORD00858,2027-05-08,CUST0023, south ,Retail,Headphones,4.0,46876.5,0.033,Cash,customer20@example.com,187506.0,181318.3
+ORD00859,2027-05-09,CUST0268,West,Online,Tablet,6.0,51363.53,1.5,Net Banking,customer153@example.com,308181.18,263494.91
+ORD00860,2027-05-10,CUST0321,South,Online,Headphones,8.0,5046.89,0.074,Net Banking,customer336@example.com,40375.12,37387.36
+ORD00861,2027-05-11,CUST0388,West,Retail,Monitor,4.0,14623.58,0.265,Net Banking,customer199@example.com,58494.32,42993.33
+ORD00862,2027-05-12,CUST0372,South,Online,Tablet,5.0,13994.92,0.042,Card,customer204@example.com,69974.6,67035.67
+ORD00863,2027-05-13,CUST0049,North,Online,Laptop,2.0,25918.64,0.016,Cash,customer229@example.com,51837.28,51007.88
+ORD00864,2027-05-14,CUST0309,South,Online,Tablet,3.0,12616.98,0.211,Card,customer281@example.com,37850.94,29864.39
+ORD00865,2027-05-15,CUST0339,East,Online,Headphones,7.0,78390.64,0.136,UPI,customer376@example.com,548734.48,474106.59
+ORD00866,2027-05-16,CUST0280,East,Retail,Headphones,6.0,43771.59,0.252,Card,customer355@example.com,262629.54,196446.9
+ORD00867,2027-05-17,CUST0328,South,Wholesale,Tablet,2.0,53135.64,0.022,UPI,customer251@example.com,106271.28,103933.31
+ORD00868,2027-05-18,CUST0336,South,Online,Phone,5.0,30611.37,0.24,Card,customer231@example.com,153056.85,116323.21
+ORD00869,2027-05-19,CUST0179,East,Retail,Monitor,7.0,23734.24,0.011,Cash,customer145@example.com,166139.68,164312.14
+ORD00870,2027-05-20,CUST0017,North,Online,Laptop,1.0,42943.95,0.008,Card,customer47@example.com,42943.95,42600.4
+ORD00871,2027-05-21,CUST0183,West,Retail,Laptop,1.0,25264.44,0.138,Cash,customer284@example.com,25264.44,21777.95
+ORD00872,2027-05-22,CUST0081,North,Online,Tablet,4.0,29439.63,0.066,Cash,customer2@example.com,117758.52,109986.46
+ORD00873,2027-05-23,CUST0046,North,Online,Headphones,6.0,38675.36,0.178,Card,customer280@example.com,232052.16,190746.88
+ORD00874,2027-05-24,CUST0050,South,Online,Phone,3.0,43160.36,0.008,Card,customer199@example.com,129481.08,128445.23
+ORD00875,2027-05-25,CUST0279,South,Retail,Tablet,7.0,83672.18,0.011,Net Banking,,585705.26,579262.5
+ORD00876,2027-05-26,CUST0202,South,Online,Phone,7.0,19254.26,0.218,Cash,customer380@example.com,134779.82,105397.82
+ORD00877,2027-05-27,CUST0216,South,Online,Tablet,5.0,41657.18,0.063,UPI,,208285.9,195163.89
+ORD00878,,CUST0299,West,Retail,Laptop,4.0,13006.17,0.197,Net Banking,customer230@example.com,52024.68,41775.82
+ORD00879,2027-05-29,CUST0220,South,Retail,Tablet,1.0,29977.44,0.225,Card,customer195@example.com,29977.44,23232.52
+ORD00880,2027-05-30,CUST0253,South,Online,Tablet,7.0,61070.35,0.018,Net Banking,customer150@example.com,427492.45,419797.59
+ORD00881,2027-05-31,CUST0035,South,ONLINE ,Phone,8.0,15118.22,0.231,Card,customer36@example.com,120945.76,93007.29
+ORD00882,2027-06-01,CUST0341,North,Wholesale,Phone,4.0,49561.39,0.081,Cash,customer13@example.com,198245.56,182187.67
+ORD00883,2027-06-02,CUST0180,East,Online,Monitor,5.0,35623.74,0.117,Card,customer290@example.com,178118.7,157278.81
+ORD00884,2027-06-03,CUST0063,South,Retail,Laptop,7.0,4716.21,0.026,Card,customer366@example.com,33013.47,32155.12
+ORD00885,2027-06-04,CUST0326,East,Online,Laptop,6.0,79334.82,0.252,UPI,customer22@example.com,476008.92,356054.67
+ORD00886,2027-06-05,CUST0294,North,Retail,Laptop,2.0,35361.51,0.168,Card,customer131@example.com,70723.02,58841.55
+ORD00887,2027-06-06,CUST0022,West,Online,Headphones,6.0,66709.38,0.151,UPI,customer244@example.com,400256.28,339817.58
+ORD00888,2027-06-07,CUST0078,South,Retail,Phone,8.0,35590.94,0.291,Card,customer282@example.com,284727.52,201871.81
+ORD00889,2027-06-08,CUST0007,West,Online,Laptop,7.0,79697.55,0.1,Card,customer295@example.com,557882.85,502094.56
+ORD00890,2027-06-09,CUST0109,,Online,Headphones,4.0,24938.31,0.267,Net Banking,customer278@example.com,99753.24,73119.12
+ORD00891,2027-06-10,CUST0040,North,Wholesale,Laptop,5.0,35245.32,0.216,Net Banking,,176226.6,138161.65
+ORD00892,2027-06-11,CUST0284,West,Online,Phone,3.0,64587.86,0.279,Net Banking,customer102@example.com,193763.58,139703.54
+ORD00893,2027-06-12,CUST0210,East,Wholesale,Laptop,6.0,29441.44,0.272,Card,customer188@example.com,176648.64,128600.21
+ORD00894,2027-06-13,CUST0393,West,Wholesale,Monitor,2.0,31192.83,0.297,UPI,customer26@example.com,62385.66,43857.12
+ORD00895,2027-06-14,CUST0300,South,Wholesale,Monitor,3.0,84561.78,0.04,UPI,,253685.34,243537.93
+ORD00896,2027-06-15,CUST0245,East,Online,Monitor,3.0,47382.77,0.239,UPI,customer155@example.com,142148.31,108174.86
+ORD00897,2027-06-16,CUST0204,West,Retail,Phone,3.0,58706.06,0.241,UPI,customer392@example.com,176118.18,133673.7
+ORD00898,2027-06-17,CUST0022,East,Online,Phone,3.0,54819.08,0.193,Cash,customer127@example.com,164457.24,132716.99
+ORD00899,2027-06-18,CUST0029,South,Online,Headphones,1.0,70433.78,0.084,UPI,customer389@example.com,70433.78,64517.34
+ORD00900,2027-06-19,CUST0247,East,Wholesale,Headphones,6.0,73303.49,0.29,UPI,customer281@example.com,439820.94,312272.87
+ORD00901,2027-06-20,CUST0002,East,Retail,Laptop,4.0,48029.63,0.061,Net Banking,customer277@example.com,192118.52,180399.29
+ORD00902,2027-06-21,CUST0017,West,Online,Monitor,8.0,25284.17,0.15,Net Banking,customer328@example.com,202273.36,171932.36
+ORD00903,2027-06-22,CUST0088,South,Online,Headphones,2.0,2280.04,0.156,UPI,customer337@example.com,4560.08,3848.71
+ORD00904,2027-06-23,CUST0354,South,Retail,Tablet,6.0,52359.24,0.049,Card,customer89@example.com,314155.44,298761.82
+ORD00905,2027-06-24,CUST0184,West,Retail,Monitor,2.0,70225.94,0.217,Cash,customer169@example.com,140451.88,109973.82
+ORD00906,2027-06-25,CUST0284,South,Online,Laptop,5.0,38488.19,0.027,UPI,customer212@example.com,192440.95,187245.04
+ORD00907,2027-06-26,CUST0165,East,Wholesale,Laptop,4.0,14292.37,0.208,Net Banking,customer391@example.com,57169.48,45278.23
+ORD00908,2027-06-27,CUST0070,South,Online,Laptop,4.0,24736.15,0.255,UPI,customer17@example.com,98944.6,73713.73
+ORD00909,2027-06-28,CUST0149,North,Online,Laptop,6.0,43520.56,0.105,Card,customer191@example.com,261123.36,233705.41
+ORD00910,2027-06-29,CUST0037,West,Retail,Headphones,7.0,71175.07,0.213,Card,customer86@example.com,498225.49,392103.46
+ORD00911,2027-06-30,CUST0309,North,Wholesale,Monitor,3.0,14888.9,0.047,Card,customer83@example.com,44666.7,42567.37
+ORD00912,2027-07-01,CUST0074,North,Online,Monitor,7.0,52168.49,0.254,UPI,customer305@example.com,365179.43,272423.85
+ORD00913,2027-07-02,CUST0151,East,Online,Phone,2.0,64122.65,0.286,UPI,customer81@example.com,128245.3,91567.14
+ORD00914,2027-07-03,CUST0393,West,Online,Headphones,3.0,79586.42,0.046,Net Banking,customer318@example.com,238759.26,227776.33
+ORD00915,2027-07-04,CUST0237,West,Wholesale,Laptop,3.0,10228.97,0.208,Net Banking,customer398@example.com,30686.91,24304.03
+ORD00916,2027-07-05,CUST0184,South,Online,Headphones,8.0,78769.05,0.152,Card,customer311@example.com,630152.4,534369.24
+ORD00917,2027-07-06,CUST0218,North,Online,Laptop,1.0,51264.23,0.159,Net Banking,customer68@example.com,51264.23,43113.22
+ORD00918,2027-07-07,CUST0314,West,Wholesale,Laptop,4.0,65251.29,0.212,Cash,customer57@example.com,261005.16,205672.07
+ORD00919,2027-07-08,CUST0102,North,Online,Laptop,4.0,4902.03,0.147,UPI,customer175@example.com,19608.12,16725.73
+ORD00920,2027-07-09,CUST0255,North,Retail,Monitor,-2.0,43195.44,0.18,UPI,customer221@example.com,302368.08,247941.83
+ORD00921,2027-07-10,CUST0350,South,Online,Phone,4.0,53055.6,0.069,UPI,customer312@example.com,212222.4,197579.05
+ORD00922,2027-07-11,CUST0229,South,Retail,Tablet,8.0,26323.48,0.114,Card,customer170@example.com,210587.84,186580.83
+ORD00923,2027-07-12,CUST0179,West,Online,Tablet,6.0,36889.19,0.26,Net Banking,customer67@example.com,221335.14,163788.0
+ORD00924,2027-07-13,CUST0059,West,Online,Monitor,6.0,47271.34,0.033,Card,customer397@example.com,283628.04,274268.31
+ORD00925,2027-07-14,CUST0100,East,Online,Phone,7.0,47123.18,0.179,Card,customer362@example.com,329862.26,270816.92
+ORD00926,2027-07-15,CUST0379,North,Retail,Laptop,2.0,3893.58,0.055,UPI,customer262@example.com,7787.16,7358.87
+ORD00927,2027-07-16,CUST0217,South,Retail,Phone,4.0,37552.13,0.254,Card,customer279@example.com,150208.52,112055.56
+ORD00928,2027-07-17,CUST0121,South,Online,Phone,5.0,18449.71,0.174,Card,customer375@example.com,92248.55,76197.3
+ORD00929,2027-07-18,CUST0168,North,Online,Monitor,2.0,77948.24,0.121,UPI,customer190@example.com,155896.48,137033.01
+ORD00930,2027-07-19,CUST0232,South,Wholesale,Monitor,1.0,83017.5,0.075,UPI,customer59@example.com,83017.5,76791.19
+ORD00931,2027-07-20,CUST0216,,Online,Laptop,2.0,25715.11,0.131,Card,,51430.22,44692.86
+ORD00932,2027-07-21,CUST0280,North,Online,Monitor,7.0,15179.44,1.5,Net Banking,customer181@example.com,106256.08,75760.59
+ORD00933,2027-07-22,CUST0103,South,Retail,Laptop,6.0,18931.03,0.153,Net Banking,customer320@example.com,113586.18,96207.49
+ORD00934,2027-07-23,CUST0260,East,Online,Monitor,3.0,40791.73,0.141,Cash,,122375.19,105120.29
+ORD00935,2027-07-24,CUST0178,North,Online,Phone,6.0,74376.9,0.224,Cash,customer189@example.com,446261.4,346298.85
+ORD00936,2027-07-25,CUST0377, south ,Online,Phone,6.0,42678.07,0.114,Net Banking,customer148@example.com,256068.42,226876.62
+ORD00937,2027-07-26,CUST0064,West,Online,Tablet,-2.0,5038.94,0.128,UPI,customer169@example.com,35272.58,30757.69
+ORD00938,2027-07-27,CUST0060,West,Online,Phone,8.0,3726.32,0.101,UPI,customer254@example.com,29810.56,26799.69
+ORD00939,2027-07-28,CUST0185,West,Retail,Monitor,8.0,19598.64,0.045,Card,customer255@example.com,156789.12,149733.61
+ORD00940,2027-07-29,CUST0204,South,Retail,Headphones,2.0,71690.59,0.214,Cash,customer205@example.com,143381.18,112697.61
+ORD00941,2027-07-30,CUST0277,West,Online,Headphones,7.0,52958.33,0.262,Card,customer213@example.com,370708.31,273582.73
+ORD00942,2027-07-31,CUST0162,South,Retail,Tablet,4.0,48004.38,0.272,Cash,customer397@example.com,192017.52,139788.75
+ORD00943,2027-08-01,CUST0366,South,Online,Tablet,,27350.78,0.264,Net Banking,customer102@example.com,109403.12,80520.7
+ORD00944,2027-08-02,CUST0190,North,Retail,Tablet,6.0,79025.86,0.136,Card,customer70@example.com,474155.16,409670.06
+ORD00945,2027-08-03,CUST0052,South,Online,Monitor,5.0,28384.24,0.085,Cash,customer320@example.com,141921.2,129857.9
+ORD00946,2027-08-04,CUST0048,South,Retail,Tablet,4.0,71028.04,0.191,UPI,customer375@example.com,284112.16,229846.74
+ORD00947,2027-08-05,CUST0390, south ,Online,Tablet,8.0,76188.23,0.286,UPI,customer244@example.com,609505.84,435187.17
+ORD00948,2027-08-06,CUST0054,West,Online,Tablet,2.0,41264.31,0.218,Cash,customer161@example.com,82528.62,64537.38
+ORD00949,,CUST0380,,Online,Phone,1.0,76051.59,0.148,Card,customer140@example.com,76051.59,64795.95
+ORD00950,2027-08-08,CUST0112,South,Online,Tablet,1.0,23781.4,0.207,Net Banking,customer188@example.com,23781.4,18858.65
+ORD00951,2027-08-09,CUST0038,,Online,Monitor,7.0,56086.39,0.232,UPI,customer21@example.com,392604.73,301520.43
+ORD00952,2027-08-10,CUST0122,South,Retail,Tablet,4.0,7796.13,0.276,UPI,customer212@example.com,31184.52,22577.59
+ORD00953,2027-08-11,CUST0246, south ,Retail,Headphones,4.0,40468.53,0.229,Net Banking,customer108@example.com,161874.12,124804.95
+ORD00954,2027-08-12,CUST0172,South,Online,Headphones,6.0,18747.14,0.13,Card,customer107@example.com,112482.84,97860.07
+ORD00955,2027-08-13,CUST0315,South,Wholesale,Tablet,4.0,5662.91,0.082,UPI,customer225@example.com,22651.64,20794.21
+ORD00956,2027-08-14,CUST0245,West,Retail,Headphones,5.0,665.36,0.15,Net Banking,customer386@example.com,3326.8,2827.78
+ORD00957,2027-08-15,CUST0161,West,Wholesale,Laptop,1.0,27840.27,0.098,UPI,customer83@example.com,27840.27,25111.92
+ORD00958,2027-08-16,CUST0254,South,Retail,Headphones,2.0,50253.76,0.283,Card,customer365@example.com,100507.52,72063.89
+ORD00959,2027-08-17,CUST0389,East,Retail,Phone,8.0,38885.25,0.152,UPI,customer208@example.com,311082.0,263797.54
+ORD00960,2027-08-18,CUST0165,West,Online,Tablet,4.0,25894.77,0.142,Net Banking,customer390@example.com,103579.08,88870.85
+ORD00961,2027-08-19,CUST0062,West,Retail,Phone,2.0,84255.08,0.104,Net Banking,customer153@example.com,168510.16,150985.1
+ORD00962,2027-08-20,CUST0164,East,Wholesale,Tablet,3.0,79880.79,0.192,Net Banking,customer399@example.com,239642.37,193631.03
+ORD00963,2027-08-21,CUST0337,West,Online,Phone,,10986.55,0.156,UPI,customer264@example.com,32959.65,27817.94
+ORD00964,2027-08-22,CUST0088,West,Online,Monitor,3.0,35488.84,0.039,Net Banking,customer268@example.com,106466.52,102314.33
+ORD00965,2027-08-23,CUST0380,West,Online,Laptop,3.0,55274.89,0.261,UPI,customer226@example.com,165824.67,122544.43
+ORD00966,2027-08-24,CUST0236,South,Wholesale,Headphones,6.0,62440.0,0.108,Net Banking,customer181@example.com,374640.0,334178.88
+ORD00967,2027-08-25,CUST0241,North,Online,Headphones,1.0,31363.4,0.13,Net Banking,customer211@example.com,31363.4,27286.16
+ORD00968,2027-08-26,CUST0127,North,Retail,Tablet,3.0,63522.76,0.062,Card,customer341@example.com,190568.28,178753.05
+ORD00969,2027-08-27,CUST0369,South,Retail,Tablet,4.0,10859.3,0.166,Net Banking,customer317@example.com,43437.2,36226.62
+ORD00970,2027-08-28,CUST0015,South,Wholesale,Monitor,5.0,28437.94,0.211,Cash,customer10@example.com,142189.7,112187.67
+ORD00971,2027-08-29,CUST0120,South,Online,Laptop,8.0,60996.07,0.264,Cash,customer278@example.com,487968.56,359144.86
+ORD00972,2027-08-30,CUST0168,East,Retail,Monitor,8.0,53314.05,0.015,Net Banking,customer334@example.com,426512.4,420114.71
+ORD00973,2027-08-31,CUST0191,South,Wholesale,Phone,3.0,71219.84,0.292,Card,customer298@example.com,213659.52,151270.94
+ORD00974,2027-09-01,CUST0190,West,Online,Monitor,5.0,4316.45,0.211,Cash,customer199@example.com,21582.25,17028.4
+ORD00975,2027-09-02,CUST0060,North,Retail,Phone,1.0,15112.26,0.085,Card,customer135@example.com,15112.26,13827.72
+ORD00976,2027-09-03,CUST0091,South,Online,Monitor,5.0,4455.07,0.061,UPI,customer270@example.com,22275.35,20916.55
+ORD00977,2027-09-04,CUST0039,West,Retail,Monitor,2.0,16612.47,1.5,Card,customer266@example.com,33224.94,30267.92
+ORD00978,2027-09-05,CUST0229,West,Online,Phone,1.0,712.54,0.263,Card,customer150@example.com,712.54,525.14
+ORD00979,2027-09-06,CUST0141,West,Online,Monitor,6.0,43031.4,0.087,Net Banking,customer163@example.com,258188.4,235726.01
+ORD00980,2027-09-07,CUST0227,West,Online,Tablet,2.0,45071.81,0.139,UPI,customer148@example.com,90143.62,77613.66
+ORD00981,2027-09-08,CUST0236,West,Online,Phone,4.0,56040.54,0.212,UPI,customer18@example.com,224162.16,176639.78
+ORD00982,2027-09-09,CUST0281,South,Online,Tablet,1.0,32932.84,0.262,UPI,customer13@example.com,32932.84,24304.44
+ORD00983,2027-09-10,CUST0219,South,Retail,Headphones,6.0,621.53,0.198,Cash,customer34@example.com,3729.18,2990.8
+ORD00984,2027-09-11,CUST0260,South,Online,Laptop,7.0,57394.89,0.226,Cash,customer170@example.com,401764.23,310965.51
+ORD00985,2027-09-12,CUST0235,East,Online,Headphones,5.0,4945.74,0.052,Cash,customer205@example.com,24728.7,23442.81
+ORD00986,2027-09-13,CUST0261,West,Retail,Headphones,7.0,73671.33,0.263,Net Banking,customer164@example.com,515699.31,380070.39
+ORD00987,2027-09-14,CUST0247,South,Retail,Tablet,4.0,2267.66,0.083,UPI,customer383@example.com,9070.64,8317.78
+ORD00988,2027-09-15,CUST0127,South,Online,Monitor,2.0,45254.72,0.039,Net Banking,customer90@example.com,90509.44,86979.57
+ORD00989,2027-09-16,CUST0099,South,Wholesale,Phone,2.0,76104.8,0.293,Net Banking,customer158@example.com,152209.6,107612.19
+ORD00990,2027-09-17,CUST0315,North,Online,Laptop,2.0,48811.24,0.06,Cash,customer99@example.com,97622.48,91765.13
+ORD00991,2027-09-18,CUST0138,North,Retail,Tablet,2.0,51852.48,0.041,Card,customer120@example.com,103704.96,99453.06
+ORD00992,2027-09-19,CUST0220,North,Online,Headphones,3.0,58048.36,0.188,UPI,customer234@example.com,174145.08,141405.8
+ORD00993,2027-09-20,CUST0079,West,Retail,Phone,2.0,-500.0,0.096,Cash,customer124@example.com,21423.82,19367.13
+ORD00994,2027-09-21,CUST0173,South,Wholesale,Monitor,5.0,57482.58,0.04,UPI,,287412.9,275916.38
+ORD00995,2027-09-22,CUST0212,West,Retail,Monitor,2.0,74872.04,0.18,UPI,customer269@example.com,149744.08,122790.15
+ORD00996,2027-09-23,CUST0251,East,Retail,Monitor,5.0,82817.79,0.228,UPI,customer333@example.com,414088.95,319676.67
+ORD00997,2027-09-24,CUST0211,North,Retail,Phone,3.0,37854.35,0.238,Card,customer86@example.com,113563.05,86535.04
+ORD00998,2027-09-25,CUST0145,North,Online,Phone,6.0,29512.34,0.047,Card,customer45@example.com,177074.04,168751.56
+ORD00999,2027-09-26,CUST0385,West,Retail,Tablet,5.0,64117.66,0.167,Net Banking,customer96@example.com,320588.3,267050.05
+ORD01000,2027-09-27,CUST0206,South,Retail,Headphones,8.0,46304.31,0.244,Card,customer232@example.com,370434.48,280048.47
+ORD01001,2027-09-28,CUST0324,West,Wholesale,Headphones,4.0,22130.84,0.048,Net Banking,customer384@example.com,88523.36,84274.24
+ORD01002,2027-09-29,CUST0295,North,Online,Tablet,3.0,14923.16,0.062,UPI,customer65@example.com,44769.48,41993.77
+ORD01003,2027-09-30,CUST0224,East,Online,Headphones,5.0,14759.99,0.001,Net Banking,customer18@example.com,73799.95,73726.15
+ORD01004,2027-10-01,CUST0355,West,Retail,Tablet,6.0,39219.34,0.157,UPI,customer212@example.com,235316.04,198371.42
+ORD01005,2027-10-02,CUST0052,South,Online,Phone,4.0,14751.03,0.058,Net Banking,customer397@example.com,59004.12,55581.88
+ORD01006,2027-10-03,CUST0369,South,Online,Laptop,5.0,2019.21,0.217,Cash,customer222@example.com,10096.05,7905.21
+ORD01007,2027-10-04,CUST0341,West,Online,Monitor,4.0,4759.31,0.289,Net Banking,customer370@example.com,19037.24,13535.48
+ORD01008,2027-10-05,CUST0202,South,Retail,Monitor,3.0,79064.73,0.063,Card,customer257@example.com,237194.19,222250.96
+ORD01009,2027-10-06,CUST0294,South,Online,Headphones,3.0,6526.18,0.195,Net Banking,customer13@example.com,19578.54,15760.72
+ORD01010,2027-10-07,CUST0209,South,Online,Monitor,8.0,6544.75,0.064,UPI,customer171@example.com,52358.0,49007.09
+ORD01011,2027-10-08,CUST0108,South,Online,Laptop,6.0,38543.1,0.005,UPI,customer309@example.com,231258.6,230102.31
+ORD01012,2027-10-09,CUST0320,West,Wholesale,Tablet,1.0,21097.74,0.228,Card,,21097.74,16287.46
+ORD01013,2027-10-10,CUST0099,West,Retail,Monitor,8.0,81842.03,0.13,Net Banking,customer78@example.com,654736.24,569620.53
+ORD01014,2027-10-11,CUST0126,South,Online,Tablet,6.0,77464.95,0.284,Cash,customer73@example.com,464789.7,332789.43
+ORD01015,2027-10-12,CUST0208,West,Online,Tablet,1.0,34611.52,0.16,Net Banking,customer266@example.com,34611.52,29073.68
+ORD01016,2027-10-13,CUST0335,North,Retail,Headphones,6.0,38335.12,0.047,Cash,customer186@example.com,230010.72,219200.22
+ORD01017,2027-10-14,CUST0154,North,Online,Monitor,5.0,32103.37,0.135,Card,customer230@example.com,160516.85,138847.08
+ORD01018,2027-10-15,CUST0198,East,Retail,Monitor,8.0,3555.37,0.061,UPI,customer150@example.com,28442.96,26707.94
+ORD01019,2027-10-16,CUST0017,West,Online,Tablet,4.0,25139.48,0.263,UPI,customer136@example.com,100557.92,74111.19
+ORD01020,2027-10-17,CUST0047,North,Wholesale,Phone,5.0,10734.31,0.207,Card,customer267@example.com,53671.55,42561.54
+ORD01021,2027-10-18,CUST0023,North,Online,Tablet,3.0,9015.65,0.102,Net Banking,customer4@example.com,27046.95,24288.16
+ORD01022,2027-10-19,CUST0029,South,Retail,Headphones,3.0,47826.93,0.158,Net Banking,customer174@example.com,143480.79,120810.83
+ORD01023,2027-10-20,CUST0348,West,Online,Monitor,5.0,8710.45,0.201,Cash,customer149@example.com,43552.25,34798.25
+ORD01024,2027-10-21,CUST0337,North,Wholesale,Monitor,7.0,9063.14,0.235,Cash,customer312@example.com,63441.98,48533.11
+ORD01025,2027-10-22,CUST0329,South,Wholesale,Laptop,8.0,41025.49,0.024,Cash,customer292@example.com,328203.92,320327.03
+ORD01026,2027-10-23,CUST0023,West,Retail,Headphones,7.0,37789.2,0.007,Cash,customer171@example.com,264524.4,262672.73
+ORD01027,2027-10-24,CUST0032,South,Online,Phone,5.0,12000.78,0.034,Card,customer106@example.com,60003.9,57963.77
+ORD01028,2027-10-25,CUST0113,North,Online,Headphones,5.0,726.61,0.118,Cash,customer95@example.com,3633.05,3204.35
+ORD01029,2027-10-26,CUST0227,North,Retail,Tablet,3.0,16685.29,0.14,Net Banking,customer85@example.com,50055.87,43048.05
+ORD01030,2027-10-27,CUST0134,South,Retail,Headphones,7.0,20318.28,0.041,Net Banking,customer110@example.com,142227.96,136396.61
+ORD01031,2027-10-28,CUST0196,South,Online,Headphones,3.0,68091.03,0.123,Cash,customer305@example.com,204273.09,179147.5
+ORD01032,2027-10-29,CUST0070,West,Online,Monitor,3.0,77841.86,0.132,Net Banking,customer19@example.com,233525.58,202700.2
+ORD01033,2027-10-30,CUST0293,East,Online,Headphones,7.0,34713.19,0.033,Cash,customer11@example.com,242992.33,234973.58
+ORD01034,2027-10-31,CUST0126,East,Retail,Monitor,5.0,34635.51,0.275,UPI,,173177.55,125553.72
+ORD01035,2027-11-01,CUST0027,West,Retail,Headphones,3.0,60661.54,0.18,UPI,customer90@example.com,181984.62,149227.39
+ORD01036,2027-11-02,CUST0298,South,Retail,Laptop,7.0,53418.95,0.117,Cash,customer333@example.com,373932.65,330182.53
+ORD01037,2027-11-03,CUST0362,South,Retail,Laptop,8.0,15937.47,1.5,Net Banking,customer301@example.com,127499.76,108119.8
+ORD01038,2027-11-04,CUST0006,West,Online,Tablet,3.0,9465.88,0.094,Card,customer308@example.com,28397.64,25728.26
+ORD01039,2027-11-05,CUST0175,South,Online,Headphones,5.0,37393.85,0.256,UPI,customer183@example.com,186969.25,139105.12
+ORD01040,2027-11-06,CUST0331,East,Online,Monitor,4.0,48162.72,0.173,Cash,customer176@example.com,192650.88,159322.28
+ORD01041,2027-11-07,CUST0283,West,Retail,Tablet,6.0,12091.6,0.148,Net Banking,customer171@example.com,72549.6,61812.26
+ORD01042,2027-11-08,CUST0343,North,Online,Tablet,8.0,,0.273,UPI,customer79@example.com,201404.8,146421.29
+ORD01043,2027-11-09,CUST0167,,Online,Monitor,5.0,26248.07,0.251,Cash,customer227@example.com,131240.35,98299.02
+ORD01044,2027-11-10,CUST0149,North,Online,Headphones,7.0,22468.89,0.244,Card,customer346@example.com,157282.23,118905.37
+ORD01045,2027-11-11,CUST0284,North,Online,Headphones,5.0,39353.44,0.068,UPI,customer103@example.com,196767.2,183387.03
+ORD01046,2027-11-12,CUST0062,South,Retail,Laptop,8.0,55631.83,0.046,Net Banking,customer23@example.com,445054.64,424582.13
+ORD01047,2027-11-13,CUST0096,South,Online,Tablet,4.0,43469.85,0.207,Cash,customer226@example.com,173879.4,137886.36
+ORD01048,2027-11-14,CUST0241,West,Online,Phone,4.0,17403.3,0.141,Net Banking,customer160@example.com,69613.2,59797.74
+ORD01049,2027-11-15,CUST0268,West,Retail,Monitor,4.0,9063.79,0.205,Card,customer319@example.com,36255.16,28822.85
+ORD01050,2027-11-16,CUST0048,West,Online,Tablet,8.0,69921.33,0.228,UPI,customer343@example.com,559370.64,431834.13
+ORD01051,2027-11-17,CUST0204,South,Online,Headphones,5.0,40923.14,0.089,Net Banking,customer381@example.com,204615.7,186404.9
+ORD01052,2027-11-18,CUST0146,South,Online,Tablet,2.0,5610.08,0.085,Net Banking,customer158@example.com,11220.16,10266.45
+ORD01053,2027-11-19,CUST0201,South,Retail,Monitor,1.0,22199.98,0.147,Net Banking,customer361@example.com,22199.98,18936.58
+ORD01054,2027-11-20,CUST0384,North,Online,Laptop,5.0,68411.46,0.082,UPI,customer48@example.com,342057.3,314008.6
+ORD01055,2027-11-21,CUST0031,West,Retail,Headphones,7.0,63983.63,0.2,Net Banking,customer150@example.com,447885.41,358308.33
+ORD01056,2027-11-22,CUST0399,South,ONLINE ,Laptop,4.0,74487.88,1.5,UPI,customer107@example.com,297951.52,231210.38
+ORD01057,2027-11-23,CUST0180,South,Retail,Phone,5.0,51316.73,0.142,Net Banking,customer370@example.com,256583.65,220148.77
+ORD01058,2027-11-24,CUST0309,West,Online,Headphones,7.0,36148.99,0.217,Net Banking,customer241@example.com,253042.93,198132.61
+ORD01059,2027-11-25,CUST0170,South,Retail,Headphones,5.0,36464.65,0.153,UPI,customer147@example.com,182323.25,154427.79
+ORD01060,2027-11-26,CUST0125,North,Online,Tablet,8.0,16772.1,0.214,UPI,customer61@example.com,134176.8,105462.96
+ORD01061,2027-11-27,CUST0309,North,Online,Tablet,6.0,55440.13,0.067,Net Banking,customer314@example.com,332640.78,310353.85
+ORD01062,2027-11-28,CUST0276,East,Online,Laptop,6.0,49876.07,0.222,UPI,customer262@example.com,299256.42,232821.49
+ORD01063,2027-11-29,CUST0058,West,Online,Headphones,7.0,13459.27,0.215,UPI,customer342@example.com,94214.89,73958.69
+ORD01064,2027-11-30,CUST0283,North,Online,Laptop,6.0,75321.37,0.08,Cash,customer176@example.com,451928.22,415773.96
+ORD01065,2027-12-01,CUST0302,West,Online,Laptop,1.0,31540.83,0.167,Net Banking,customer60@example.com,31540.83,26273.51
+ORD01066,2027-12-02,CUST0156,West,Online,Tablet,4.0,4560.39,0.257,Card,customer134@example.com,18241.56,13553.48
+ORD01067,2027-12-03,CUST0371,West,Online,Laptop,2.0,28105.12,0.075,Net Banking,customer249@example.com,56210.24,51994.47
+ORD01068,2027-12-04,CUST0257,South,Retail,Laptop,5.0,73983.37,0.221,UPI,,369916.85,288165.23
+ORD01069,2027-12-05,CUST0134,North,Wholesale,Monitor,2.0,77970.37,0.286,Card,customer29@example.com,155940.74,111341.69
+ORD01070,2027-12-06,CUST0005,West,Online,Monitor,5.0,41862.23,0.26,UPI,customer330@example.com,209311.15,154890.25
+ORD01071,2027-12-07,CUST0270,South,Retail,Phone,3.0,81304.18,1.5,UPI,customer213@example.com,243912.54,214643.04
+ORD01072,2027-12-08,CUST0084,East,Online,Monitor,1.0,74439.22,0.182,Cash,customer159@example.com,74439.22,60891.28
+ORD01073,2027-12-09,CUST0303,West,Online,Monitor,1.0,70205.78,0.298,Cash,customer222@example.com,70205.78,49284.46
+ORD01074,2027-12-10,CUST0211,North,Online,Phone,5.0,73124.46,0.171,Card,customer296@example.com,365622.3,303100.89
+ORD01075,2027-12-11,CUST0187,West,Online,Monitor,1.0,32675.75,0.035,UPI,customer1@example.com,32675.75,31532.1
+ORD01076,2027-12-12,CUST0066,West,Online,Tablet,7.0,64385.1,0.014,Card,customer177@example.com,450695.7,444385.96
+ORD01077,2027-12-13,CUST0285,East,Online,Headphones,7.0,49221.75,0.237,UPI,customer102@example.com,344552.25,262893.37
+ORD01078,2027-12-14,CUST0067,South,Online,Laptop,6.0,61271.25,0.127,Cash,customer37@example.com,367627.5,320938.81
+ORD01079,2027-12-15,CUST0168,West,Online,Phone,2.0,15399.59,0.074,Net Banking,customer15@example.com,30799.18,28520.04
+ORD01080,2027-12-16,CUST0335,South,Online,Phone,7.0,62262.49,0.104,Card,customer177@example.com,435837.43,390510.34
+ORD01081,2027-12-17,CUST0369,West,Online,Phone,6.0,81410.2,0.227,Cash,customer218@example.com,488461.2,377580.51
+ORD01082,2027-12-18,CUST0396,West,Online,Headphones,4.0,25970.45,0.14,UPI,customer204@example.com,103881.8,89338.35
+ORD01083,2027-12-19,CUST0384,West,Online,Monitor,1.0,83828.56,0.261,UPI,customer314@example.com,83828.56,61949.31
+ORD01084,2027-12-20,CUST0223,South,Online,Tablet,-2.0,32379.53,0.22,Cash,customer184@example.com,161897.65,126280.17
+ORD01085,2027-12-21,CUST0081,North,Online,Tablet,7.0,17256.59,0.292,Card,customer236@example.com,120796.13,85523.66
+ORD01086,2027-12-22,CUST0336,South,Online,Headphones,1.0,9855.03,0.267,Net Banking,customer327@example.com,9855.03,7223.74
+ORD01087,2027-12-23,CUST0321,South,Online,Tablet,1.0,66797.03,0.076,UPI,customer263@example.com,66797.03,61720.46
+ORD01088,2027-12-24,CUST0397,South,Wholesale,Phone,4.0,47315.97,0.198,Card,,189263.88,151789.63
+ORD01089,2027-12-25,CUST0261,East,Online,Laptop,5.0,26348.66,0.006,Net Banking,customer89@example.com,131743.3,130952.84
+ORD01090,2027-12-26,CUST0057,South,Online,Phone,4.0,51855.32,0.297,Net Banking,customer315@example.com,207421.28,145817.16
+ORD01091,2027-12-27,CUST0202,West,Online,Monitor,4.0,28462.37,0.078,Cash,customer279@example.com,113849.48,104969.22
+ORD01092,2027-12-28,CUST0180,West,Wholesale,Tablet,3.0,38303.48,0.199,Cash,customer234@example.com,114910.44,92043.26
+ORD01093,2027-12-29,CUST0338,South,Retail,Tablet,1.0,73374.52,0.255,Card,customer2@example.com,73374.52,54664.02
+ORD01094,2027-12-30,CUST0158,East,Retail,Tablet,1.0,56910.29,1.5,UPI,customer217@example.com,56910.29,54178.6
+ORD01095,2027-12-31,CUST0132,East,Wholesale,Headphones,1.0,64887.32,0.254,UPI,customer344@example.com,64887.32,48405.94
+ORD01096,2028-01-01,CUST0033,South,Online,Headphones,6.0,49742.73,0.004,Net Banking,customer258@example.com,298456.38,297262.55
+ORD01097,2028-01-02,CUST0335,North,Wholesale,Laptop,7.0,84271.84,0.133,UPI,customer3@example.com,589902.88,511445.8
+ORD01098,2028-01-03,CUST0303,West,Online,Laptop,4.0,,0.142,Cash,customer116@example.com,83141.44,71335.36
+ORD01099,2028-01-04,CUST0017,West,Retail,Phone,,22552.95,0.112,UPI,customer228@example.com,22552.95,20027.02
+ORD01100,2028-01-05,CUST0174,East,Online,Headphones,4.0,8185.11,0.176,Cash,customer325@example.com,32740.44,26978.12
+ORD01101,2028-01-06,CUST0192,West,Online,Tablet,8.0,47247.75,0.274,Card,customer178@example.com,377982.0,274414.93
+ORD01102,2028-01-07,CUST0188,West,Wholesale,Headphones,2.0,52270.86,0.098,Cash,customer343@example.com,104541.72,94296.63
+ORD01103,2028-01-08,CUST0368,South,Online,Monitor,4.0,61802.65,0.174,Card,customer319@example.com,247210.6,204195.96
+ORD01104,2028-01-09,CUST0061,East,Wholesale,Tablet,,28745.5,0.263,Cash,customer107@example.com,143727.5,105927.17
+ORD01105,2028-01-10,CUST0123,South,Online,Phone,3.0,1387.54,0.232,Card,customer78@example.com,4162.62,3196.89
+ORD01106,2028-01-11,CUST0073,West,Retail,Phone,4.0,53868.23,0.012,Net Banking,customer362@example.com,215472.92,212887.24
+ORD01107,2028-01-12,CUST0098,North,Wholesale,Laptop,4.0,84889.57,0.283,Net Banking,customer236@example.com,339558.28,243463.29
+ORD01108,2028-01-13,CUST0363,South,Online,Tablet,4.0,25283.6,0.014,Cash,customer340@example.com,101134.4,99718.52
+ORD01109,2028-01-14,CUST0377,West,Wholesale,Phone,6.0,15920.05,0.177,Net Banking,customer369@example.com,95520.3,78613.21
+ORD01110,2028-01-15,CUST0018,South,Retail,Phone,5.0,24201.57,0.173,Net Banking,customer170@example.com,121007.85,100073.49
+ORD01111,2028-01-16,CUST0253,West,Retail,Laptop,1.0,36361.42,0.236,Card,customer19@example.com,36361.42,27780.12
+ORD01112,2028-01-17,CUST0094,South,Online,Monitor,1.0,21589.78,0.045,Cash,customer364@example.com,21589.78,20618.24
+ORD01113,2028-01-18,CUST0078,West,Online,Headphones,4.0,29720.17,1.5,UPI,customer234@example.com,118880.68,112461.12
+ORD01114,2028-01-19,CUST0117,West,Retail,Tablet,8.0,54374.2,0.226,Net Banking,customer49@example.com,434993.6,336685.05
+ORD01115,2028-01-20,CUST0078,South,ONLINE ,Tablet,1.0,29556.62,0.045,Net Banking,customer212@example.com,29556.62,28226.57
+ORD01116,2028-01-21,CUST0197,West,Online,Headphones,1.0,33876.39,0.141,Net Banking,customer12@example.com,33876.39,29099.82
+ORD01117,2028-01-22,CUST0399,South,Online,Tablet,6.0,3738.65,0.219,UPI,customer116@example.com,22431.9,17519.31
+ORD01118,2028-01-23,CUST0235,East,Wholesale,Monitor,4.0,78053.83,0.195,Card,customer140@example.com,312215.32,251333.33
+ORD01119,2028-01-24,CUST0290,East,Online,Tablet,2.0,34792.9,0.063,Card,customer182@example.com,69585.8,65201.89
+ORD01120,2028-01-25,CUST0198,West,Retail,Tablet,2.0,28127.35,0.091,Card,customer227@example.com,56254.7,51135.52
+ORD01121,2028-01-26,CUST0006,North,Wholesale,Tablet,6.0,7670.89,0.291,Net Banking,customer336@example.com,46025.34,32631.97
+ORD01122,2028-01-27,CUST0034,South,Online,Monitor,5.0,54033.61,0.135,Cash,customer141@example.com,270168.05,233695.36
+ORD01123,2028-01-28,CUST0108,East,Online,Monitor,6.0,73472.78,0.013,UPI,customer295@example.com,440836.68,435105.8
+ORD01124,2028-01-29,CUST0098,East,Retail,Tablet,3.0,3833.62,0.066,UPI,customer377@example.com,11500.86,10741.8
+ORD01125,2028-01-30,CUST0337,South,Online,Laptop,5.0,12647.31,0.103,Card,customer300@example.com,63236.55,56723.19
+ORD01126,2028-01-31,CUST0338,North,Retail,Headphones,7.0,12741.9,0.3,Cash,customer102@example.com,89193.3,62435.31
+ORD01127,2028-02-01,CUST0342,South,Retail,Headphones,3.0,51332.57,0.091,UPI,customer272@example.com,153997.71,139983.92
+ORD01128,2028-02-02,CUST0256,West,Retail,Laptop,4.0,78332.16,0.008,Net Banking,customer113@example.com,313328.64,310822.01
+ORD01129,2028-02-03,CUST0223,North,Online,Phone,2.0,37407.09,0.154,Card,customer192@example.com,74814.18,63292.8
+ORD01130,2028-02-04,CUST0260,South,Retail,Headphones,6.0,29453.22,0.025,Net Banking,customer254@example.com,176719.32,172301.34
+ORD01131,2028-02-05,CUST0163,,Retail,Phone,1.0,65178.41,0.082,Card,customer118@example.com,65178.41,59833.78
+ORD01132,2028-02-06,CUST0269,North,Online,Headphones,2.0,63208.47,0.298,UPI,customer2@example.com,126416.94,88744.69
+ORD01133,2028-02-07,CUST0318,West,Retail,Monitor,6.0,21237.91,0.211,UPI,customer335@example.com,127427.46,100540.27
+ORD01134,2028-02-08,CUST0306,South,Wholesale,Headphones,1.0,13963.95,0.015,Cash,customer292@example.com,13963.95,13754.49
+ORD01135,2028-02-09,CUST0246,West,Retail,Laptop,8.0,30638.62,0.135,Cash,customer50@example.com,245108.96,212019.25
+ORD01136,2028-02-10,CUST0024,West,Online,Tablet,4.0,66004.83,0.051,Card,customer151@example.com,264019.32,250554.33
+ORD01137,2028-02-11,CUST0290,West,Online,Tablet,4.0,59187.12,0.037,UPI,customer105@example.com,236748.48,227988.79
+ORD01138,2028-02-12,CUST0147,North,Online,Headphones,5.0,56714.52,0.176,Cash,customer392@example.com,283572.6,233663.82
+ORD01139,2028-02-13,CUST0298,South,Online,Phone,6.0,-500.0,0.152,UPI,customer377@example.com,423366.78,359015.03
+ORD01140,2028-02-14,CUST0216,West,Online,Phone,4.0,23809.08,0.223,Card,customer277@example.com,95236.32,73998.62
+ORD01141,2028-02-15,CUST0353,,Wholesale,Laptop,8.0,29104.23,0.268,Card,customer177@example.com,232833.84,170434.37
+ORD01142,2028-02-16,CUST0136,South,Online,Monitor,8.0,-500.0,0.074,Cash,customer21@example.com,31472.24,29143.29
+ORD01143,2028-02-17,CUST0373,North,Retail,Headphones,2.0,73889.33,0.277,UPI,customer99@example.com,147778.66,106843.97
+ORD01144,2028-02-18,CUST0338,West,Online,Laptop,6.0,49652.68,0.155,Cash,customer38@example.com,297916.08,251739.09
+ORD01145,2028-02-19,CUST0133,East,Online,Phone,3.0,25586.05,0.078,Card,customer316@example.com,76758.15,70771.01
+ORD01146,2028-02-20,CUST0194,East,Online,Phone,8.0,6226.11,0.254,Cash,customer36@example.com,49808.88,37157.42
+ORD01147,2028-02-21,CUST0213,West,Online,Headphones,3.0,61586.61,0.011,Card,customer272@example.com,184759.83,182727.47
+ORD01148,2028-02-22,CUST0308,South,Retail,Tablet,3.0,63730.63,0.168,Cash,customer382@example.com,191191.89,159071.65
+ORD01149,2028-02-23,CUST0276,South,Wholesale,Phone,6.0,56742.02,0.216,Net Banking,customer124@example.com,340452.12,266914.46
+ORD01150,2028-02-24,CUST0341,South,Wholesale,Phone,7.0,17600.06,0.084,UPI,customer274@example.com,123200.42,112851.58
+ORD01151,2028-02-25,CUST0148,East,Online,Tablet,2.0,77653.74,0.259,Card,customer352@example.com,155307.48,115082.84
+ORD01152,2028-02-26,CUST0202,North,Retail,Phone,5.0,64104.83,0.072,Card,customer172@example.com,320524.15,297446.41
+ORD01153,2028-02-27,CUST0173,West,Online,Laptop,3.0,56029.07,0.252,UPI,customer180@example.com,168087.21,125729.23
+ORD01154,2028-02-28,CUST0364,West,Wholesale,Headphones,5.0,55452.4,0.024,Card,customer81@example.com,277262.0,270607.71
+ORD01155,2028-02-29,CUST0122,South,Online,Tablet,5.0,76903.88,0.048,Net Banking,customer172@example.com,384519.4,366062.47
+ORD01156,2028-03-01,CUST0235,East,Online,Phone,8.0,78931.2,0.114,Net Banking,customer350@example.com,631449.6,559464.35
+ORD01157,2028-03-02,CUST0049,North,Online,Monitor,8.0,50770.71,0.256,Net Banking,customer266@example.com,406165.68,302187.27
+ORD01158,2028-03-03,CUST0341,West,Online,Monitor,6.0,35621.07,0.043,Net Banking,customer81@example.com,213726.42,204536.18
+ORD01159,2028-03-04,CUST0154,West,Online,Laptop,6.0,31140.08,0.263,Cash,customer211@example.com,186840.48,137701.43
+ORD01160,2028-03-05,CUST0137,West,Wholesale,Laptop,8.0,69685.02,0.069,UPI,customer283@example.com,557480.16,519014.03
+ORD01161,2028-03-06,CUST0234,South,Retail,Laptop,2.0,54915.84,0.136,UPI,customer31@example.com,109831.68,94894.57
+ORD01162,2028-03-07,CUST0200,North,Wholesale,Monitor,6.0,6890.57,0.106,UPI,customer306@example.com,41343.42,36961.02
+ORD01163,2028-03-08,CUST0340,North,Online,Monitor,7.0,12386.05,0.035,Net Banking,customer81@example.com,86702.35,83667.77
+ORD01164,2028-03-09,CUST0213,,Retail,Monitor,2.0,76550.74,0.283,UPI,customer118@example.com,153101.48,109773.76
+ORD01165,2028-03-10,CUST0207,North,Online,Monitor,8.0,75222.77,0.131,UPI,customer167@example.com,601782.16,522948.7
+ORD01166,2028-03-11,CUST0042,North,Online,Tablet,6.0,80922.62,0.207,Cash,customer202@example.com,485535.72,385029.83
+ORD01167,2028-03-12,CUST0009,West,Online,Tablet,3.0,36567.58,0.173,UPI,customer367@example.com,109702.74,90724.17
+ORD01168,2028-03-13,CUST0160,North,Online,Monitor,4.0,66720.76,1.5,UPI,customer90@example.com,266883.04,226583.7
+ORD01169,2028-03-14,CUST0400,North,Retail,Phone,4.0,70459.25,0.185,Card,customer103@example.com,281837.0,229697.16
+ORD01170,2028-03-15,CUST0367,West,Online,Headphones,8.0,27073.74,0.27,Card,customer152@example.com,216589.92,158110.64
+ORD01171,2028-03-16,CUST0252,East,Online,Headphones,8.0,12652.84,0.21,Card,customer343@example.com,101222.72,79965.95
+ORD01172,2028-03-17,CUST0253,West,Retail,Headphones,7.0,84748.28,0.16,UPI,customer387@example.com,593237.96,498319.89
+ORD01173,2028-03-18,CUST0157,East,Online,Headphones,6.0,2908.06,0.194,Net Banking,customer182@example.com,17448.36,14063.38
+ORD01174,2028-03-19,CUST0072,West,Wholesale,Phone,1.0,50914.49,0.182,UPI,customer278@example.com,50914.49,41648.05
+ORD01175,2028-03-20,CUST0004,East,Online,Laptop,,55390.47,0.13,Cash,customer367@example.com,443123.76,385517.67
+ORD01176,2028-03-21,CUST0136,South,Retail,Tablet,2.0,58063.47,0.187,UPI,customer339@example.com,116126.94,94411.2
+ORD01177,2028-03-22,CUST0127,East,Retail,Monitor,2.0,21988.89,0.133,UPI,customer273@example.com,43977.78,38128.74
+ORD01178,2028-03-23,CUST0077,South,Retail,Monitor,1.0,61431.68,0.227,Card,customer217@example.com,61431.68,47486.69
+ORD01179,2028-03-24,CUST0104,South,Retail,Phone,8.0,18668.22,0.291,Cash,customer394@example.com,149345.76,105886.14
+ORD01180,2028-03-25,CUST0010,South,Wholesale,Phone,4.0,70528.09,0.288,Cash,customer96@example.com,282112.36,200864.0
+ORD01181,2028-03-26,CUST0244,North,Retail,Tablet,2.0,18898.23,0.246,UPI,customer146@example.com,37796.46,28498.53
+ORD01182,2028-03-27,CUST0371,West,Online,Headphones,1.0,59326.17,0.181,Cash,customer286@example.com,59326.17,48588.13
+ORD01183,2028-03-28,CUST0277,South,Online,Laptop,4.0,66665.95,0.225,UPI,customer9@example.com,266663.8,206664.44
+ORD01184,2028-03-29,CUST0180,North,Retail,Phone,6.0,16344.26,0.053,UPI,customer201@example.com,98065.56,92868.09
+ORD01185,2028-03-30,CUST0169,South,Online,Phone,8.0,20495.56,0.144,Cash,customer342@example.com,163964.48,140353.59
+ORD01186,2028-03-31,CUST0124,West,Online,Headphones,5.0,66301.13,0.077,Cash,customer71@example.com,331505.65,305979.71
+ORD01187,2028-04-01,CUST0057,South,Online,Tablet,5.0,7629.81,0.001,Card,customer322@example.com,38149.05,38110.9
+ORD01188,2028-04-02,CUST0240,East,Online,Laptop,7.0,16497.91,0.29,UPI,customer165@example.com,115485.37,81994.61
+ORD01189,2028-04-03,CUST0227,West,Online,Phone,8.0,38910.69,0.259,UPI,customer345@example.com,311285.52,230662.57
+ORD01190,2028-04-04,CUST0003,North,Retail,Laptop,3.0,79089.9,0.154,Net Banking,customer254@example.com,237269.7,200730.17
+ORD01191,2028-04-05,CUST0167,West,Retail,Tablet,8.0,47912.96,0.076,UPI,customer63@example.com,383303.68,354172.6
+ORD01192,2028-04-06,CUST0112,South,Retail,Headphones,5.0,33166.93,0.208,Net Banking,customer295@example.com,165834.65,131341.04
+ORD01193,2028-04-07,CUST0069,North,Online,Tablet,8.0,83169.04,0.13,Cash,,665352.32,578856.52
+ORD01194,2028-04-08,CUST0282,East,Online,Headphones,1.0,39603.16,0.241,Card,customer98@example.com,39603.16,30058.8
+ORD01195,2028-04-09,CUST0211,West,Retail,Monitor,1.0,37065.67,0.3,UPI,customer356@example.com,37065.67,25945.97
+ORD01196,2028-04-10,CUST0254,South,Online,Headphones,8.0,35195.69,0.105,Net Banking,customer351@example.com,281565.52,252001.14
+ORD01197,2028-04-11,CUST0286,East,Retail,Phone,6.0,26776.04,0.073,UPI,customer19@example.com,160656.24,148928.33
+ORD01198,2028-04-12,CUST0393,South,Online,Headphones,2.0,27920.07,0.08,Cash,customer152@example.com,55840.14,51372.93
+ORD01199,2028-04-13,CUST0322,South,Wholesale,Phone,8.0,58575.41,0.028,Net Banking,customer38@example.com,468603.28,455482.39
+ORD01200,2028-04-14,CUST0249,East,Online,Tablet,1.0,3806.73,0.118,Cash,customer109@example.com,3806.73,3357.54
+ORD00460,2026-04-05,CUST0043,East,Online,Tablet,5.0,13527.91,0.076,Cash,customer372@example.com,67639.55,62498.94
+ORD00458,2026-04-03,CUST0254,North,Retail,Monitor,-2.0,9438.52,0.154,Cash,customer240@example.com,75508.16,63879.9
+ORD01023,2027-10-20,CUST0348,West,Online,Monitor,5.0,8710.45,0.201,Cash,customer149@example.com,43552.25,34798.25
+ORD00142,2025-05-22,CUST0086,North,Online,Laptop,3.0,10898.26,0.165,UPI,customer345@example.com,32694.78,27300.14
+ORD00669,2026-10-31,CUST0368,South,Retail,Tablet,5.0,37809.96,0.087,Cash,customer103@example.com,189049.8,172602.47
+ORD01012,2027-10-09,CUST0320,West,Wholesale,Tablet,1.0,21097.74,0.228,Card,,21097.74,16287.46
+ORD00152,2025-06-01,CUST0113,South,Online,Headphones,8.0,6135.65,0.019,Card,,49085.2,48152.58
+ORD00831,2027-04-11,CUST0099,West,Online,Monitor,3.0,981.19,0.272,Net Banking,customer350@example.com,2943.57,2142.92
+ORD00751,2027-01-21,CUST0385,West,Online,Monitor,6.0,19634.21,0.241,Net Banking,customer371@example.com,117805.26,89414.19
+ORD00047,2025-02-16,CUST0179,North,Online,Laptop,2.0,72682.56,0.248,Card,,145365.12,109314.57
+ORD01133,2028-02-07,CUST0318,West,Retail,Monitor,6.0,21237.91,0.211,UPI,customer335@example.com,127427.46,100540.27
+ORD00129,2025-05-09,CUST0230,South,Online,Phone,4.0,,0.286,Net Banking,customer303@example.com,285843.32,204092.13
+ORD00035,2025-02-04,CUST0356,North,Online,Phone,3.0,6035.33,0.22,Card,customer360@example.com,18105.99,14122.67
+ORD00281,2025-10-08,CUST0111,South,Online,Laptop,6.0,39220.95,0.26,UPI,customer52@example.com,235325.7,174141.02
+ORD00595,2026-08-18,CUST0129,West,Retail,Headphones,1.0,27085.14,0.172,Cash,customer290@example.com,27085.14,22426.5
+ORD00722,2026-12-23,CUST0373,South,Retail,Phone,3.0,13974.2,0.109,UPI,customer366@example.com,41922.6,37353.04
+ORD01129,2028-02-03,CUST0223,North,Online,Phone,2.0,37407.09,0.154,Card,customer192@example.com,74814.18,63292.8
+ORD00400,2026-02-04,CUST0125,South,Retail,Headphones,3.0,33987.89,0.119,Card,customer308@example.com,101963.67,89829.99
+ORD00695,2026-11-26,CUST0037,South,Wholesale,Laptop,6.0,58927.24,0.292,Net Banking,customer109@example.com,353563.44,250322.92
+ORD00110,2025-04-20,CUST0283,South,Wholesale,Monitor,3.0,53463.31,0.177,Cash,customer216@example.com,160389.93,132000.91
+ORD00670,2026-11-01,CUST0053,South,Online,Phone,4.0,54131.04,0.041,Cash,customer134@example.com,216524.16,207646.67
+ORD00888,2027-06-07,CUST0078,South,Retail,Phone,8.0,35590.94,0.291,Card,customer282@example.com,284727.52,201871.81
+ORD00475,2026-04-20,CUST0254,West,Wholesale,Phone,8.0,56228.96,0.05,Card,customer191@example.com,449831.68,427340.1
+ORD01164,2028-03-09,CUST0213,,Retail,Monitor,2.0,76550.74,0.283,UPI,customer118@example.com,153101.48,109773.76
+ORD00545,2026-06-29,CUST0333,South,Retail,Laptop,2.0,6409.87,0.011,UPI,customer146@example.com,12819.74,12678.72

@@ -1,0 +1,50 @@
+{
+  "source_file": "data/raw/sales_orders_raw.csv",
+  "rows_before": 1225,
+  "rows_after": 1200,
+  "duplicate_order_ids_removed": 25,
+  "missing_values_before": {
+    "order_id": 0,
+    "order_date": 10,
+    "customer_id": 0,
+    "region": 22,
+    "sales_channel": 0,
+    "product": 0,
+    "quantity": 18,
+    "unit_price": 16,
+    "discount_pct": 0,
+    "payment_method": 0,
+    "customer_email": 33
+  },
+  "invalid_values_detected": {
+    "quantity_nonpositive": 13,
+    "unit_price_nonpositive": 10,
+    "discount_out_of_range": 14
+  },
+  "missing_values_after": {
+    "order_id": 0,
+    "order_date": 0,
+    "customer_id": 0,
+    "region": 0,
+    "sales_channel": 0,
+    "product": 0,
+    "quantity": 0,
+    "unit_price": 0,
+    "discount_pct": 0,
+    "payment_method": 0,
+    "customer_email": 0,
+    "gross_sales": 0,
+    "net_sales": 0
+  },
+  "cleaning_actions": [
+    "Trimmed whitespace and standardized category capitalization",
+    "Removed duplicate order IDs, keeping the first occurrence",
+    "Imputed missing/invalid quantity with valid median (4)",
+    "Imputed missing/invalid unit price with valid median (39883.10)",
+    "Set missing discounts to 0 and out-of-range discounts to 0",
+    "Filled missing/invalid order dates with median valid date (2026-08-25)",
+    "Filled missing categorical identifiers with Unknown",
+    "Recomputed gross_sales and net_sales from cleaned inputs"
+  ],
+  "cleaned_at_utc": "2026-12-29T11:11:06.970338+00:00"
+}

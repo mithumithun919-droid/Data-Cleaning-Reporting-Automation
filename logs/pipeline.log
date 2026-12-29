@@ -1,0 +1,2 @@
+2026-12-29 11:11:06,908 | INFO | Starting data cleaning and reporting pipeline
+2026-12-29 11:11:07,488 | INFO | Completed successfully: 1225 raw rows -> 1200 cleaned rows
